@@ -1,7 +1,655 @@
 {
-  "updatedAt": "2026-11-19",
-  "total": 732,
+  "updatedAt": "2026-11-21",
+  "total": 756,
   "items": [
+    {
+      "slug": "fde-20261120-6f6e4671",
+      "lang": "zh",
+      "title": {
+        "zh": "昇腾算力训出了双榜SOTA的具身世界模型，华为云这次想把整套底座开放出来",
+        "en": ""
+      },
+      "summary": {
+        "zh": "国产算力的成熟，把具身竞争维度从「芯片有多强」，拉入了一个比拼训练效率、数据规模、部署成本和场景落地速度的多维战场。",
+        "en": ""
+      },
+      "body": {
+        "zh": "国产算力的成熟，把具身竞争维度从「芯片有多强」，拉入了一个比拼训练效率、数据规模、部署成本和场景落地速度的多维战场。",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-20",
+      "link": "https://www.qbitai.com/2026/11/511610.html",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-1bc1d453",
+      "lang": "zh",
+      "title": {
+        "zh": "Anthropic上市首日涨17%，市值一度冲至2万亿刀，AI热潮还能持续多久？",
+        "en": ""
+      },
+      "summary": {
+        "zh": "Anthropic与科技巨头们唇齿相依 文 | 刘思洁 封面来源 | Unsplash 11月19日，Anthropic（Nasdaq：ANT） 正式登陆纳斯达克 ，股票发行价最终定在83美元，开盘价111.50美元，盘中最高涨至115.10美元，按完全稀释口径计算，市值一度约 2.08万亿美元，按已发行股份计算约1.51万亿美元， 收盘报97.17美元，收盘时较发行价高约17%。 其募资额也超越SpaceX，为813亿美元，刷新了全球…",
+        "en": ""
+      },
+      "body": {
+        "zh": "Anthropic与科技巨头们唇齿相依 文 | 刘思洁 封面来源 | Unsplash 11月19日，Anthropic（Nasdaq：ANT） 正式登陆纳斯达克 ，股票发行价最终定在83美元，开盘价111.50美元，盘中最高涨至115.10美元，按完全稀释口径计算，市值一度约 2.08万亿美元，按已发行股份计算约1.51万亿美元， 收盘报97.17美元，收盘时较发行价高约17%。 其募资额也超越SpaceX，为813亿美元，刷新了全球…",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-20",
+      "link": "https://36kr.com/p/4077873869099904?f=rss",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-1147440b",
+      "lang": "zh",
+      "title": {
+        "zh": "美股大型科技股盘前普跌，Anthropic跌超9%",
+        "en": ""
+      },
+      "summary": {
+        "zh": "36氪获悉，美股大型科技股盘前普跌，截至发稿，Anthropic跌超9%，闪迪跌超6%，Meta跌超3%，英伟达、亚马逊、微软跌超2%，特斯拉跌超1%，谷歌跌0.57%，苹果涨0.15%。",
+        "en": ""
+      },
+      "body": {
+        "zh": "36氪获悉，美股大型科技股盘前普跌，截至发稿，Anthropic跌超9%，闪迪跌超6%，Meta跌超3%，英伟达、亚马逊、微软跌超2%，特斯拉跌超1%，谷歌跌0.57%，苹果涨0.15%。",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-20",
+      "link": "https://36kr.com/newsflashes/4078096790525063?f=rss",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-6d1b9764",
+      "lang": "zh",
+      "title": {
+        "zh": "具身机器人进入真机时代，华为云CloudRobo开始组队发力了",
+        "en": ""
+      },
+      "summary": {
+        "zh": "一批卡可以轮流服务多家公司，一次适配也能让更多团队受益。算力不必家家从头买，工程上的坑也不用家家重新踩。",
+        "en": ""
+      },
+      "body": {
+        "zh": "一批卡可以轮流服务多家公司，一次适配也能让更多团队受益。算力不必家家从头买，工程上的坑也不用家家重新踩。",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-20",
+      "link": "https://www.qbitai.com/2026/11/511426.html",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-4356321a",
+      "lang": "zh",
+      "title": {
+        "zh": "热门中概股美股盘前多数下跌，网易跌超6%",
+        "en": ""
+      },
+      "summary": {
+        "zh": "36氪获悉，热门中概股美股盘前多数下跌，截至发稿，网易跌超6%，京东、百度、小鹏集团跌超2%，拼多多、哔哩哔哩、理想汽车跌超1%，蔚来跌0.76%，阿里巴巴涨0.36%。",
+        "en": ""
+      },
+      "body": {
+        "zh": "36氪获悉，热门中概股美股盘前多数下跌，截至发稿，网易跌超6%，京东、百度、小鹏集团跌超2%，拼多多、哔哩哔哩、理想汽车跌超1%，蔚来跌0.76%，阿里巴巴涨0.36%。",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-20",
+      "link": "https://36kr.com/newsflashes/4078099126621059?f=rss",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-21370b4d",
+      "lang": "zh",
+      "title": {
+        "zh": "Anthropic IPO募集资金总额约为935亿美元",
+        "en": ""
+      },
+      "summary": {
+        "zh": "Anthropic报告称IPO已结束，承销商全额行使超额配售权，公司IPO募集资金总额约为935亿美元。（财联社）",
+        "en": ""
+      },
+      "body": {
+        "zh": "Anthropic报告称IPO已结束，承销商全额行使超额配售权，公司IPO募集资金总额约为935亿美元。（财联社）",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-20",
+      "link": "https://36kr.com/newsflashes/4078090882601862?f=rss",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-d99f8a0e",
+      "lang": "zh",
+      "title": {
+        "zh": "Anthropic美股盘前跌超10%",
+        "en": ""
+      },
+      "summary": {
+        "zh": "36氪获悉，Anthropic盘前跌幅扩大至10%，报87.5美元/股，较IPO发行价83美元仅高出约5.4%。该股周四上市首日开盘报111.5美元，盘中一度冲高至115美元，收报97.17美元，较发行价上涨17.1%。按最新盘前报价计算，股价较首日开盘价已回落约21.5%，上市首日的涨幅基本回吐。",
+        "en": ""
+      },
+      "body": {
+        "zh": "36氪获悉，Anthropic盘前跌幅扩大至10%，报87.5美元/股，较IPO发行价83美元仅高出约5.4%。该股周四上市首日开盘报111.5美元，盘中一度冲高至115美元，收报97.17美元，较发行价上涨17.1%。按最新盘前报价计算，股价较首日开盘价已回落约21.5%，上市首日的涨幅基本回吐。",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-20",
+      "link": "https://36kr.com/newsflashes/4078067142612097?f=rss",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-d7ce2481",
+      "lang": "zh",
+      "title": {
+        "zh": "双系统决策+双层自进化，Agnes让Agent效率最高提速14倍，成本骤降至1/27！",
+        "en": ""
+      },
+      "summary": {
+        "zh": "已开源Agnes Harness",
+        "en": ""
+      },
+      "body": {
+        "zh": "已开源Agnes Harness",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-20",
+      "link": "https://www.qbitai.com/2026/11/511582.html",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-77505777",
+      "lang": "zh",
+      "title": {
+        "zh": "36氪首发丨中科院博士做二维半导体制造全流程产线设备，完成数千万天使轮融资",
+        "en": ""
+      },
+      "summary": {
+        "zh": "作者 | 乔钰杰 编辑 | 袁斯来 本文约2400字，建议阅读6分钟 硬氪获悉，国内覆盖二维半导体集成电路制造「生长—转移—检测」全流程的专用产线设备商「基元科技」近日完成数千万元天使轮融资，由朝晖芯华基金领投（朝晖资本与中芯国际创始人张汝京博士联合管理），宁创投、常州高新投、南慧创投等跟投，云岫资本担任后续融资财务顾问。 基元科技成立于2021年，是全球较早涉足二维半导体装备及材料产业化的企业之一。公司创始人王迪拥有中科院安徽光机所光…",
+        "en": ""
+      },
+      "body": {
+        "zh": "作者 | 乔钰杰 编辑 | 袁斯来 本文约2400字，建议阅读6分钟 硬氪获悉，国内覆盖二维半导体集成电路制造「生长—转移—检测」全流程的专用产线设备商「基元科技」近日完成数千万元天使轮融资，由朝晖芯华基金领投（朝晖资本与中芯国际创始人张汝京博士联合管理），宁创投、常州高新投、南慧创投等跟投，云岫资本担任后续融资财务顾问。 基元科技成立于2021年，是全球较早涉足二维半导体装备及材料产业化的企业之一。公司创始人王迪拥有中科院安徽光机所光…",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-20",
+      "link": "https://36kr.com/p/4077431786968198?f=rss",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-1d4d4b96",
+      "lang": "zh",
+      "title": {
+        "zh": "11月26日，WISE2026商业之王大会·具身智能&文商旅分会场落地北京亦庄。首批嘉宾阵容，今日正式揭晓！欢迎扫码报名，我们现场见。",
+        "en": ""
+      },
+      "summary": {
+        "zh": "11月26日，36氪将联合欧氪律、氪睿研究院，在北京举办 WISE2026商业之王大会·具身智能分会场 ，以“文商旅的‘赛博场景’：具身智能激活新消费赛道”为主题，聚焦文商旅等线下消费场景，汇集头部商管集团、具身智能企业、投资机构与专业服务机构，共同探讨技术应用与商业创新的落地机会。 作为36氪最重要的年度商业盛会之一，WISE大会持续关注新技术、新产业与新商业模式的演进。当技术走向应用，法律服务不可或缺。 欧氪律联合36氪启动 《20…",
+        "en": ""
+      },
+      "body": {
+        "zh": "11月26日，36氪将联合欧氪律、氪睿研究院，在北京举办 WISE2026商业之王大会·具身智能分会场 ，以“文商旅的‘赛博场景’：具身智能激活新消费赛道”为主题，聚焦文商旅等线下消费场景，汇集头部商管集团、具身智能企业、投资机构与专业服务机构，共同探讨技术应用与商业创新的落地机会。 作为36氪最重要的年度商业盛会之一，WISE大会持续关注新技术、新产业与新商业模式的演进。当技术走向应用，法律服务不可或缺。 欧氪律联合36氪启动 《20…",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-20",
+      "link": "https://36kr.com/p/4077464212542596?f=rss",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-8ca115f5",
+      "lang": "zh",
+      "title": {
+        "zh": "36氪首发丨多地国资押注，这家中性原子量子计算企业获数亿元B轮投资",
+        "en": ""
+      },
+      "summary": {
+        "zh": "图源/企业 本文约 3600 字，建议阅读 9 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，中性原子量子计算公司——杭州原子矩阵计算有限公司（MatriQ，下称“原子矩阵”）近日宣布完成数亿元人民币B轮融资。 本轮融资由杭州产投集团、杭州高新金投、成都科创投、鸿瑞达投资、博世创投、广州海珠城发、川创投等机构共同参与，集合多地国资平台、产业资本及市场化投资机构。本轮融资将为公司链接区域资源、落地量超融合试点、深化产业生态合作提供支撑。 一年…",
+        "en": ""
+      },
+      "body": {
+        "zh": "图源/企业 本文约 3600 字，建议阅读 9 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，中性原子量子计算公司——杭州原子矩阵计算有限公司（MatriQ，下称“原子矩阵”）近日宣布完成数亿元人民币B轮融资。 本轮融资由杭州产投集团、杭州高新金投、成都科创投、鸿瑞达投资、博世创投、广州海珠城发、川创投等机构共同参与，集合多地国资平台、产业资本及市场化投资机构。本轮融资将为公司链接区域资源、落地量超融合试点、深化产业生态合作提供支撑。 一年…",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-20",
+      "link": "https://36kr.com/p/4077393088386184?f=rss",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-6b1f0c00",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Signal is blocking Gemini and Siri AI from reading your screen"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems tha…"
+      },
+      "body": {
+        "zh": "",
+        "en": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems tha…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-11-20",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-01c3b55f",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Anthropic rival says companies can (mostly) skip the pricey models"
+      },
+      "summary": {
+        "zh": "",
+        "en": "On the day Anthropic went public, Fireworks AI’s co-founder made the case for open source models as a cheaper alternative, and addressed the breaches that have cost the company some customers’ trust."
+      },
+      "body": {
+        "zh": "",
+        "en": "On the day Anthropic went public, Fireworks AI’s co-founder made the case for open source models as a cheaper alternative, and addressed the breaches that have cost the company some customers’ trust."
+      },
+      "category": {
+        "zh": "",
+        "en": "Enterprise Adoption"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-20",
+      "link": "https://techcrunch.com/2026/11/19/anthropic-rival-says-companies-can-mostly-skip-the-pricey-models/",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-7c29f3eb",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "The Hungry Butler Effect: Concealed Commercial Incentives in LLMs"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models Comments URL: https://news.ycombinator…"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models Comments URL: https://news.ycombinator…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-11-20",
+      "link": "https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-e758d44e",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Apple may be developing its own AI agent that runs your Mac"
+      },
+      "summary": {
+        "zh": "",
+        "en": "The iPhone maker appears to be building agents that can compete with the likes of Meta Muse, Instinct, Claude, and OpenAI Dots."
+      },
+      "body": {
+        "zh": "",
+        "en": "The iPhone maker appears to be building agents that can compete with the likes of Meta Muse, Instinct, Claude, and OpenAI Dots."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-20",
+      "link": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-442f2494",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Anthropic mathematician Levent Alpöge claims he has proved the Riemann hypothesis, one of mathematics's most notoriously difficult problems, with the help of Claude, cracking a puzzle that has eluded some of the world's …"
+      },
+      "body": {
+        "zh": "",
+        "en": "Anthropic mathematician Levent Alpöge claims he has proved the Riemann hypothesis, one of mathematics's most notoriously difficult problems, with the help of Claude, cracking a puzzle that has eluded some of the world's …"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-11-20",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261120-6fee6109",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Signal to restrict screenshots over AI agent concerns – again"
+      },
+      "summary": {
+        "zh": "",
+        "en": "The messaging app similarly limited screenshots because of Microsoft Recall last year."
+      },
+      "body": {
+        "zh": "",
+        "en": "The messaging app similarly limited screenshots because of Microsoft Recall last year."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "zdnet.com"
+      },
+      "date": "2026-11-20",
+      "link": "https://www.zdnet.com/innovation/signal-restricts-screenshots-over-ai-agent-concerns/",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261119-48556626",
+      "lang": "zh",
+      "title": {
+        "zh": "三个月四轮，估值近百亿，浙大、阿里系具身大脑公司再获新融资｜硬氪首发",
+        "en": ""
+      },
+      "summary": {
+        "zh": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，具身大脑企业「原力无限INFIFORCE」近日完成数千万元Pre-B轮融资，由杭州市属国有资本投资运营平台杭州资本独家投资。资金将重点投向具身大脑AtomBrain的技术研发，持续深耕真实落地场景，推进产品工程化打磨与规模化产业化落地。 这是公司在三个月内完成的第四轮融资，此前，原力无限已接连完成近10亿元A轮、A+轮融资，10月获浙江省级国资平台浙创投近亿元投资。目前估值近百亿元。 本轮融资也是千亿…",
+        "en": ""
+      },
+      "body": {
+        "zh": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，具身大脑企业「原力无限INFIFORCE」近日完成数千万元Pre-B轮融资，由杭州市属国有资本投资运营平台杭州资本独家投资。资金将重点投向具身大脑AtomBrain的技术研发，持续深耕真实落地场景，推进产品工程化打磨与规模化产业化落地。 这是公司在三个月内完成的第四轮融资，此前，原力无限已接连完成近10亿元A轮、A+轮融资，10月获浙江省级国资平台浙创投近亿元投资。目前估值近百亿元。 本轮融资也是千亿…",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-19",
+      "link": "https://36kr.com/p/4075109837149321?f=rss",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261119-b2f8bf75",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Meta’s AI agent Muse is mixing up conversations and could be exposing private data, report says"
+      },
+      "summary": {
+        "zh": "",
+        "en": "In some of these instances, employees said Muse surfaced messages about childcare requests they never made, career advice they never asked for, product orders they never placed, and bank account balances that didn't belo…"
+      },
+      "body": {
+        "zh": "",
+        "en": "In some of these instances, employees said Muse surfaced messages about childcare requests they never made, career advice they never asked for, product orders they never placed, and bank account balances that didn't belo…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Talent Market"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-19",
+      "link": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261119-44c9502e",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "These tech outages are giving Y2K, AI agent style"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Are the recent outages in the airline booking systems, banking platforms, and productivity platforms really a coincidence? There's actually likely something deeper going on, cybersecurity experts say."
+      },
+      "body": {
+        "zh": "",
+        "en": "Are the recent outages in the airline booking systems, banking platforms, and productivity platforms really a coincidence? There's actually likely something deeper going on, cybersecurity experts say."
+      },
+      "category": {
+        "zh": "",
+        "en": "AI Security"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-19",
+      "link": "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261119-122b097e",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Google gives Gemini the ability to use your Mac for you"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Google's latest update to Gemini brings an AI agent to the Mac that can organize files, fill out forms, and tackle multistep workflows."
+      },
+      "body": {
+        "zh": "",
+        "en": "Google's latest update to Gemini brings an AI agent to the Mac that can organize files, fill out forms, and tackle multistep workflows."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-19",
+      "link": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261119-30cae0f9",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Anthropic's IPO price was set at $83, representing more than $80 billion in new capital raised."
+      },
+      "body": {
+        "zh": "",
+        "en": "Anthropic's IPO price was set at $83, representing more than $80 billion in new capital raised."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-19",
+      "link": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261119-72ee48e6",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development"
+      },
+      "summary": {
+        "zh": "",
+        "en": "In his Nasdaq opening bell speech, Dario Amodei reiterated Anthropic's commitment to pacing AI development, regardless of business or political pressure."
+      },
+      "body": {
+        "zh": "",
+        "en": "In his Nasdaq opening bell speech, Dario Amodei reiterated Anthropic's commitment to pacing AI development, regardless of business or political pressure."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-19",
+      "link": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
+      "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261119-8fd7a6b0",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Anthropic’s IPO puts AI’s circular financing boom to the test"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Anthropic faces enormous compute commitments as it goes public, but its biggest infrastructure partners, including Amazon and Google, could continue profiting from AI even if Anthropic loses its lead."
+      },
+      "body": {
+        "zh": "",
+        "en": "Anthropic faces enormous compute commitments as it goes public, but its biggest infrastructure partners, including Amazon and Google, could continue profiting from AI even if Anthropic loses its lead."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-19",
+      "link": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
+      "archivedAt": "2026-11-21"
+    },
     {
       "slug": "fde-20261119-c2a91642",
       "lang": "zh",
