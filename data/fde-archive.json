@@ -1,7 +1,574 @@
 {
-  "updatedAt": "2026-11-21",
-  "total": 756,
+  "updatedAt": "2026-11-22",
+  "total": 779,
   "items": [
+    {
+      "slug": "fde-20261121-7a0a02b0",
+      "lang": "zh",
+      "title": {
+        "zh": "沐曦股份曦云C系列GPU率先完成腾讯混元Hy4 Day 0适配",
+        "en": ""
+      },
+      "summary": {
+        "zh": "据沐曦股份消息，11月20日，腾讯混元正式开源Hy4。沐曦股份旗下曦云C系列GPU率先完成Hy4的Day 0适配。（财联社）",
+        "en": ""
+      },
+      "body": {
+        "zh": "据沐曦股份消息，11月20日，腾讯混元正式开源Hy4。沐曦股份旗下曦云C系列GPU率先完成Hy4的Day 0适配。（财联社）",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-21",
+      "link": "https://36kr.com/newsflashes/4079148232168323?f=rss",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261121-a643c3c2",
+      "lang": "zh",
+      "title": {
+        "zh": "腾讯姚顺雨团队：Hy4仍有很大改进空间，计划训练更大规模模型",
+        "en": ""
+      },
+      "summary": {
+        "zh": "11月21日凌晨，腾讯首席AI科学家姚顺雨带着混元团队出现在海外社交媒体社区，做了一场文字AMA（公开问答）。问答环节，有人直言：字节跳动和Kimi等（参数量）似乎都在往3T甚至5T推，你们为什么停在700B？混元团队回应：“Hy3和Hy4已经证明，较小的模型也能超越较大的模型，而且更便宜。”不过，混元团队也表示，Hy4仍有很大的改进空间，尤其是通过后训练。“我们正投入大量精力进行大规模强化学习，同时继续改善用户体验和模型安全。我们还计…",
+        "en": ""
+      },
+      "body": {
+        "zh": "11月21日凌晨，腾讯首席AI科学家姚顺雨带着混元团队出现在海外社交媒体社区，做了一场文字AMA（公开问答）。问答环节，有人直言：字节跳动和Kimi等（参数量）似乎都在往3T甚至5T推，你们为什么停在700B？混元团队回应：“Hy3和Hy4已经证明，较小的模型也能超越较大的模型，而且更便宜。”不过，混元团队也表示，Hy4仍有很大的改进空间，尤其是通过后训练。“我们正投入大量精力进行大规模强化学习，同时继续改善用户体验和模型安全。我们还计…",
+        "en": ""
+      },
+      "category": {
+        "zh": "安全",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-21",
+      "link": "https://36kr.com/newsflashes/4078961086764168?f=rss",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261121-3b220674",
+      "lang": "zh",
+      "title": {
+        "zh": "刚刚，DeepSeek V1作者创业项目曝光：开源Agent",
+        "en": ""
+      },
+      "summary": {
+        "zh": "专为本地部署而生",
+        "en": ""
+      },
+      "body": {
+        "zh": "专为本地部署而生",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-21",
+      "link": "https://www.qbitai.com/2026/11/511570.html",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261121-4edf5937",
+      "lang": "zh",
+      "title": {
+        "zh": "华为星芒品牌总经理回应O1 PRO定价争议：努力贴近4999",
+        "en": ""
+      },
+      "summary": {
+        "zh": "11月21日凌晨，华为OSTA星芒品牌总经理刘赫公布O1 PRO首销进展：16G版本已在全平台售罄，远超预期，12G版本仅部分门店和平台合作伙伴有现货，目前正在全力以赴协调产能和版本生产弹性。针对定价争议，刘赫回应称：“星芒要便宜还是星芒要创新，我们选择创新优先。”他也表示，在努力贴近4999这个国补后的价格，这一点导致其高配备货过于谨慎。（界面新闻）",
+        "en": ""
+      },
+      "body": {
+        "zh": "11月21日凌晨，华为OSTA星芒品牌总经理刘赫公布O1 PRO首销进展：16G版本已在全平台售罄，远超预期，12G版本仅部分门店和平台合作伙伴有现货，目前正在全力以赴协调产能和版本生产弹性。针对定价争议，刘赫回应称：“星芒要便宜还是星芒要创新，我们选择创新优先。”他也表示，在努力贴近4999这个国补后的价格，这一点导致其高配备货过于谨慎。（界面新闻）",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-21",
+      "link": "https://36kr.com/newsflashes/4078979742946435?f=rss",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261121-63add316",
+      "lang": "zh",
+      "title": {
+        "zh": "WISE2026「年度人物·产业攻坚者」名册正式发布丨他们，向产业深处走去",
+        "en": ""
+      },
+      "summary": {
+        "zh": "“在行动和言说中，人们表明了他们是谁。” 汉娜·阿伦特在《人的境况》中讨论人的独特性，而商业世界习惯以浪潮辨认一代人。人工智能、具身智能、硬科技，几个词便能勾勒当下创业的轮廓。 2026年，这些词正在落到具体的人身上。 创业者带着各自的技术积累走到台前，在算力、芯片、机器人乃至更长周期的科研方向上寻找机会。商业版图沿着技术的边界重新划分，判断一家公司的潜力，也越来越需要理解创业者究竟选中了什么问题。 但趋势解释不了全部。同一个时代提供相…",
+        "en": ""
+      },
+      "body": {
+        "zh": "“在行动和言说中，人们表明了他们是谁。” 汉娜·阿伦特在《人的境况》中讨论人的独特性，而商业世界习惯以浪潮辨认一代人。人工智能、具身智能、硬科技，几个词便能勾勒当下创业的轮廓。 2026年，这些词正在落到具体的人身上。 创业者带着各自的技术积累走到台前，在算力、芯片、机器人乃至更长周期的科研方向上寻找机会。商业版图沿着技术的边界重新划分，判断一家公司的潜力，也越来越需要理解创业者究竟选中了什么问题。 但趋势解释不了全部。同一个时代提供相…",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-21",
+      "link": "https://36kr.com/p/4079476599772038?f=rss",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261121-4d4767d8",
+      "lang": "zh",
+      "title": {
+        "zh": "问界M9车主被曝开启辅助驾驶时睡觉，官方暂无回应",
+        "en": ""
+      },
+      "summary": {
+        "zh": "近日，一位武汉问界M9车主在社交媒体上发布视频，炫耀自己出差返程时全程开启辅助驾驶，直接在驾驶位熟睡，引发关注。网络上流传的视频显示，该车主表示，“科技改变生活，全程智驾！出差回程太累了，倒头就睡。华为问界 M9全程智驾开回武汉。”他还称车子一共行驶6.3万公里，其中4万多公里都是全程智驾。目前，该车主的账号和视频已经无法搜索到。针对此事，截至发稿前，鸿蒙智行方面暂无回应。（新浪科技）",
+        "en": ""
+      },
+      "body": {
+        "zh": "近日，一位武汉问界M9车主在社交媒体上发布视频，炫耀自己出差返程时全程开启辅助驾驶，直接在驾驶位熟睡，引发关注。网络上流传的视频显示，该车主表示，“科技改变生活，全程智驾！出差回程太累了，倒头就睡。华为问界 M9全程智驾开回武汉。”他还称车子一共行驶6.3万公里，其中4万多公里都是全程智驾。目前，该车主的账号和视频已经无法搜索到。针对此事，截至发稿前，鸿蒙智行方面暂无回应。（新浪科技）",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-21",
+      "link": "https://36kr.com/newsflashes/4079153796354949?f=rss",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261121-9d1a479a",
+      "lang": "zh",
+      "title": {
+        "zh": "软银孙正义被曝曾考虑1万亿美元收购SK海力士",
+        "en": ""
+      },
+      "summary": {
+        "zh": "据知情人士透露，软银首席执行官孙正义近期接洽华尔街机构，商议融资推进一笔规模达万亿级美元的收购，目标是存储芯片巨头SK海力士，但软银发言人表示，孙正义现已不再积极推进该交易。软银发言人称：“软银会考察大量机会，这笔交易目前已不再纳入积极评估范围。”倘若软银推进收购，这将是这位OpenAI投资方做出的最大胆布局，让孙正义切入具备极高战略价值的存储芯片市场。孙正义愿意考量这样一项看似遥不可及的交易，足以体现其野心。收购SK海力士的成本极为高…",
+        "en": ""
+      },
+      "body": {
+        "zh": "据知情人士透露，软银首席执行官孙正义近期接洽华尔街机构，商议融资推进一笔规模达万亿级美元的收购，目标是存储芯片巨头SK海力士，但软银发言人表示，孙正义现已不再积极推进该交易。软银发言人称：“软银会考察大量机会，这笔交易目前已不再纳入积极评估范围。”倘若软银推进收购，这将是这位OpenAI投资方做出的最大胆布局，让孙正义切入具备极高战略价值的存储芯片市场。孙正义愿意考量这样一项看似遥不可及的交易，足以体现其野心。收购SK海力士的成本极为高…",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-21",
+      "link": "https://36kr.com/newsflashes/4078915481179273?f=rss",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261121-5bfef244",
+      "lang": "zh",
+      "title": {
+        "zh": "美新科技：子公司星曜宇航已启动4米级舱段生产",
+        "en": ""
+      },
+      "summary": {
+        "zh": "美新科技在接待机构调研时表示，子公司四川星曜宇航航天科技有限公司成立于2026年2月，是一家专注于商业航天运载火箭全箭结构件的专业化企业。目前项目进展顺利，各类设备陆续进场安装中，10月底已启动了4米级舱段生产。（财联社）",
+        "en": ""
+      },
+      "body": {
+        "zh": "美新科技在接待机构调研时表示，子公司四川星曜宇航航天科技有限公司成立于2026年2月，是一家专注于商业航天运载火箭全箭结构件的专业化企业。目前项目进展顺利，各类设备陆续进场安装中，10月底已启动了4米级舱段生产。（财联社）",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-21",
+      "link": "https://36kr.com/newsflashes/4079129043653510?f=rss",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261121-dcaa34c6",
+      "lang": "zh",
+      "title": {
+        "zh": "源杰科技独家直投芯钬量子A++轮融资",
+        "en": ""
+      },
+      "summary": {
+        "zh": "11月20日晚，上海芯钬量子科技有限公司宣布完成A++轮融资，由源杰科技独家直投。此前，公司天使轮、A轮及A+轮分别由慧眼资本、京东方显智链和交银资本投资。本轮融资后，芯钬量子将围绕工业AI与多物理场仿真能力的深度融合持续加大投入。芯钬量子表示，未来还将探索量子计算、超导、光子芯片、自旋电子及拓扑物态等前沿领域的应用需求。（界面新闻）",
+        "en": ""
+      },
+      "body": {
+        "zh": "11月20日晚，上海芯钬量子科技有限公司宣布完成A++轮融资，由源杰科技独家直投。此前，公司天使轮、A轮及A+轮分别由慧眼资本、京东方显智链和交银资本投资。本轮融资后，芯钬量子将围绕工业AI与多物理场仿真能力的深度融合持续加大投入。芯钬量子表示，未来还将探索量子计算、超导、光子芯片、自旋电子及拓扑物态等前沿领域的应用需求。（界面新闻）",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-21",
+      "link": "https://36kr.com/newsflashes/4079020257924233?f=rss",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261121-cfc5b404",
+      "lang": "zh",
+      "title": {
+        "zh": "港股年内发生超70起要约收购， 数量已超过去年全年",
+        "en": ""
+      },
+      "summary": {
+        "zh": "今年以来，港股要约收购热度持续走高。Wind数据显示，年内港股市场已累计发生74起要约收购，数量已超过去年全年。要约收购类型丰富，涵盖主动要约与被动要约、全面要约及部分要约，产业资本、财务投资人持续进场布局，成为港股资本市场的突出看点。低估值、上市平台价值以及产业整合需求，共同催生本轮要约收购热潮，带动市场并购重组活跃度明显抬升。业内人士表示，要约收购是优化资本市场资源配置的重要方式。借助要约收购，优质资源可向竞争力更强、发展潜力更大的…",
+        "en": ""
+      },
+      "body": {
+        "zh": "今年以来，港股要约收购热度持续走高。Wind数据显示，年内港股市场已累计发生74起要约收购，数量已超过去年全年。要约收购类型丰富，涵盖主动要约与被动要约、全面要约及部分要约，产业资本、财务投资人持续进场布局，成为港股资本市场的突出看点。低估值、上市平台价值以及产业整合需求，共同催生本轮要约收购热潮，带动市场并购重组活跃度明显抬升。业内人士表示，要约收购是优化资本市场资源配置的重要方式。借助要约收购，优质资源可向竞争力更强、发展潜力更大的…",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-21",
+      "link": "https://36kr.com/newsflashes/4078911164617856?f=rss",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261121-aa6ae200",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Pandex – Official European Law for AI Agents, over MCP"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://www.pandex.io Comments URL: https://news.ycombinator.com/item?id=50593481 Points: 15 # Comments: 2"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://www.pandex.io Comments URL: https://news.ycombinator.com/item?id=50593481 Points: 15 # Comments: 2"
+      },
+      "category": {
+        "zh": "",
+        "en": "Regulation"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-11-21",
+      "link": "https://www.pandex.io",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261121-908dd9b9",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Here are the top AI agents that can live in your text messages"
+      },
+      "summary": {
+        "zh": "",
+        "en": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work."
+      },
+      "body": {
+        "zh": "",
+        "en": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-21",
+      "link": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261121-ad979da4",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Can Anthropic afford to put safety first?"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Today, I’m talking with Hayden Field, The Verge’s senior AI reporter, about the Anthropic IPO for the third and final episode in our series about AI in real life. The AI lab behind Claude went public on the Nasdaq last T…"
+      },
+      "body": {
+        "zh": "",
+        "en": "Today, I’m talking with Hayden Field, The Verge’s senior AI reporter, about the Anthropic IPO for the third and final episode in our series about AI in real life. The AI lab behind Claude went public on the Nasdaq last T…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-11-21",
+      "link": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261121-073715a3",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?"
+      },
+      "summary": {
+        "zh": "",
+        "en": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too."
+      },
+      "body": {
+        "zh": "",
+        "en": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-21",
+      "link": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261121-37711453",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "The UN fails to agree on rules regulating ‘killer robots’"
+      },
+      "summary": {
+        "zh": "",
+        "en": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called \"killer robots.\" Eventually, representatives left the meetings a…"
+      },
+      "body": {
+        "zh": "",
+        "en": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called \"killer robots.\" Eventually, representatives left the meetings a…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-11-21",
+      "link": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261120-dda34a2e",
+      "lang": "zh",
+      "title": {
+        "zh": "给万卡国产芯装个“超级外挂”！清华团队要造最强国产Token工厂",
+        "en": ""
+      },
+      "summary": {
+        "zh": "联合华为昇腾，五年冲刺十万卡",
+        "en": ""
+      },
+      "body": {
+        "zh": "联合华为昇腾，五年冲刺十万卡",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-20",
+      "link": "https://www.qbitai.com/2026/11/511679.html",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261120-1e5c6b29",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO"
+      },
+      "summary": {
+        "zh": "",
+        "en": "At the upgraded $83/share IPO price, Anthropic's seven founders each pocketed $280 million, while the company nabbed nearly $105 billion."
+      },
+      "body": {
+        "zh": "",
+        "en": "At the upgraded $83/share IPO price, Anthropic's seven founders each pocketed $280 million, while the company nabbed nearly $105 billion."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-20",
+      "link": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261120-b3efd8da",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building."
+      },
+      "summary": {
+        "zh": "",
+        "en": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building."
+      },
+      "body": {
+        "zh": "",
+        "en": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-20",
+      "link": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261120-c54db34f",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Chips can survive the space environment — can their financing?"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?"
+      },
+      "body": {
+        "zh": "",
+        "en": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-20",
+      "link": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261120-d6cace76",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US"
+      },
+      "summary": {
+        "zh": "",
+        "en": "President Donald Trump promised to put a \"tremendous tax\" on companies that build data centers outside of the US, even as states and cities around the country are placing restrictions on new applications to build them. \"…"
+      },
+      "body": {
+        "zh": "",
+        "en": "President Donald Trump promised to put a \"tremendous tax\" on companies that build data centers outside of the US, even as states and cities around the country are placing restrictions on new applications to build them. \"…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-11-20",
+      "link": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261120-342990cb",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?"
+      },
+      "body": {
+        "zh": "",
+        "en": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "feeds.arstechnica.com"
+      },
+      "date": "2026-11-20",
+      "link": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
+      "archivedAt": "2026-11-22"
+    },
     {
       "slug": "fde-20261120-6f6e4671",
       "lang": "zh",
@@ -460,6 +1027,60 @@
       "date": "2026-11-20",
       "link": "https://www.zdnet.com/innovation/signal-restricts-screenshots-over-ai-agent-concerns/",
       "archivedAt": "2026-11-21"
+    },
+    {
+      "slug": "fde-20261119-d6232c09",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Anthropic’s IPO could deliver $156B to charity"
+      },
+      "summary": {
+        "zh": "",
+        "en": "At a stock price of $95, the frontier lab's Public Benefit Foundation, its employee donations, and the company's match tot up to $156 billion."
+      },
+      "body": {
+        "zh": "",
+        "en": "At a stock price of $95, the frontier lab's Public Benefit Foundation, its employee donations, and the company's match tot up to $156 billion."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-19",
+      "link": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
+      "archivedAt": "2026-11-22"
+    },
+    {
+      "slug": "fde-20261119-9ba6c01e",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Introducing Tool Retrieval in the Gemini API"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Gemini spark on a space background"
+      },
+      "body": {
+        "zh": "",
+        "en": "Gemini spark on a space background"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "blog.google"
+      },
+      "date": "2026-11-19",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "archivedAt": "2026-11-22"
     },
     {
       "slug": "fde-20261119-48556626",
