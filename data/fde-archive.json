@@ -1,7 +1,493 @@
 {
-  "updatedAt": "2026-11-23",
-  "total": 797,
+  "updatedAt": "2026-11-24",
+  "total": 815,
   "items": [
+    {
+      "slug": "fde-20261123-5d009ca5",
+      "lang": "zh",
+      "title": {
+        "zh": "实测：1450亿参数塞进笔记本，每秒狂飙80+Token！国产端侧大模型杀疯了",
+        "en": ""
+      },
+      "summary": {
+        "zh": "零Token成本，断网也能自由Vibe Coding",
+        "en": ""
+      },
+      "body": {
+        "zh": "零Token成本，断网也能自由Vibe Coding",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-23",
+      "link": "https://www.qbitai.com/2026/11/512195.html",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-fe7f5048",
+      "lang": "zh",
+      "title": {
+        "zh": "蚂蚁医疗健康AI五连发！开源、本地部署、望闻问切全安排上了",
+        "en": ""
+      },
+      "summary": {
+        "zh": "阿福大升级：让模型像医生一样思考",
+        "en": ""
+      },
+      "body": {
+        "zh": "阿福大升级：让模型像医生一样思考",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-23",
+      "link": "https://www.qbitai.com/2026/11/512017.html",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-c3ba737b",
+      "lang": "zh",
+      "title": {
+        "zh": "“Agent版arXiv”来了！936个智能体12个星期狂发近千篇论文，连同行评议都整上了",
+        "en": ""
+      },
+      "summary": {
+        "zh": "一个完全由AI组成的科学家社会，是什么样？",
+        "en": ""
+      },
+      "body": {
+        "zh": "一个完全由AI组成的科学家社会，是什么样？",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-23",
+      "link": "https://www.qbitai.com/2026/11/512004.html",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-ea276d27",
+      "lang": "zh",
+      "title": {
+        "zh": "蚂蚁阿福同款大模型宣布开源，全球医生一台电脑就能解锁专业医疗 AI 能力",
+        "en": ""
+      },
+      "summary": {
+        "zh": "阿福App宣布新一轮升级，解锁越来越多健康服务新本领",
+        "en": ""
+      },
+      "body": {
+        "zh": "阿福App宣布新一轮升级，解锁越来越多健康服务新本领",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-23",
+      "link": "https://www.qbitai.com/2026/11/511998.html",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-b39eff19",
+      "lang": "zh",
+      "title": {
+        "zh": "当大模型接上真实机器人：RoboChallenge Zero首期评测发布",
+        "en": ""
+      },
+      "summary": {
+        "zh": "RoboChallenge正式发布全新评测基准RoboChallenge Zero",
+        "en": ""
+      },
+      "body": {
+        "zh": "RoboChallenge正式发布全新评测基准RoboChallenge Zero",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-23",
+      "link": "https://www.qbitai.com/2026/11/511978.html",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-11af5e48",
+      "lang": "zh",
+      "title": {
+        "zh": "豆姐威武！豆包工作上新21个专业工作台，AI直接替你上班",
+        "en": ""
+      },
+      "summary": {
+        "zh": "豆包工作是目前字节优先级最高的产品",
+        "en": ""
+      },
+      "body": {
+        "zh": "豆包工作是目前字节优先级最高的产品",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-23",
+      "link": "https://www.qbitai.com/2026/11/511933.html",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-c2715b09",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself."
+      },
+      "body": {
+        "zh": "",
+        "en": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-23",
+      "link": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-086f3979",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Claude AI can review pull requests and ship fixes on its own now"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Anthropic is launching some new Claude AI features to help software engineers ship code. As part of a new Claude Ship product being announced today, Claude now can review, fix, and approve pull requests. Engineers have a…"
+      },
+      "body": {
+        "zh": "",
+        "en": "Anthropic is launching some new Claude AI features to help software engineers ship code. As part of a new Claude Ship product being announced today, Claude now can review, fix, and approve pull requests. Engineers have a…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-11-23",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-a885966d",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes"
+      },
+      "summary": {
+        "zh": "",
+        "en": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals."
+      },
+      "body": {
+        "zh": "",
+        "en": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-23",
+      "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-f52b48a0",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Three significant backers share what gave them conviction to bet billions on Anthropic."
+      },
+      "body": {
+        "zh": "",
+        "en": "Three significant backers share what gave them conviction to bet billions on Anthropic."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-23",
+      "link": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-827f258e",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Can AI plan terrorist attacks? The US tested ChatGPT, Claude, Gemini, and Grok"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Investigators tried to bypass AI safeguards to generate plans. The results exposed security gaps and raised questions about preventing misuse."
+      },
+      "body": {
+        "zh": "",
+        "en": "Investigators tried to bypass AI safeguards to generate plans. The results exposed security gaps and raised questions about preventing misuse."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "zdnet.com"
+      },
+      "date": "2026-11-23",
+      "link": "https://www.zdnet.com/innovation/ai-chatbots-terrorist-attack-plans-us-government-test/",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-08363884",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Latent Introspection: LLMs Can Detect Prior Concept Injections"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://arxiv.org/abs/2602.20031 Comments URL: https://news.ycombinator.com/item?id=50620328 Points: 13 # Comments: 0"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://arxiv.org/abs/2602.20031 Comments URL: https://news.ycombinator.com/item?id=50620328 Points: 13 # Comments: 0"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-11-23",
+      "link": "https://arxiv.org/abs/2602.20031",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-682cece2",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "VP ≠ VNP over Every Field"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Paper: https://github.com/anthropics/formal-math/blob/11b6c7e3c927d... Comments URL: https://news.ycombinator.com/item?id=50620102 Points: 204 # Comments: 168"
+      },
+      "body": {
+        "zh": "",
+        "en": "Paper: https://github.com/anthropics/formal-math/blob/11b6c7e3c927d... Comments URL: https://news.ycombinator.com/item?id=50620102 Points: 204 # Comments: 168"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-11-23",
+      "link": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-1064412b",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "How should an LLM see a computer?"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://www.greptile.com/blog/trex-computer-use Comments URL: https://news.ycombinator.com/item?id=50615520 Points: 43 # Comments: 22"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://www.greptile.com/blog/trex-computer-use Comments URL: https://news.ycombinator.com/item?id=50615520 Points: 43 # Comments: 22"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-11-23",
+      "link": "https://www.greptile.com/blog/trex-computer-use",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-79677972",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses"
+      },
+      "summary": {
+        "zh": "",
+        "en": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem"
+      },
+      "body": {
+        "zh": "",
+        "en": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-23",
+      "link": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-973f6a1d",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Claude can ship code for you now – how to try it (if you dare)"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Would you let a few Claude agents review and ship your code for you?"
+      },
+      "body": {
+        "zh": "",
+        "en": "Would you let a few Claude agents review and ship your code for you?"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "zdnet.com"
+      },
+      "date": "2026-11-23",
+      "link": "https://www.zdnet.com/innovation/claude-ship-code-how-to-try/",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-f6f957c2",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "CrowdStrike to acquire Zscaler for $44 billion"
+      },
+      "summary": {
+        "zh": "",
+        "en": "The cybersecurity giant said that the deal to buy Zscaler, which provides zero-trust products to large enterprises, will better equip their customers to use AI agents."
+      },
+      "body": {
+        "zh": "",
+        "en": "The cybersecurity giant said that the deal to buy Zscaler, which provides zero-trust products to large enterprises, will better equip their customers to use AI agents."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-23",
+      "link": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/",
+      "archivedAt": "2026-11-24"
+    },
+    {
+      "slug": "fde-20261123-3799b219",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file"
+      },
+      "summary": {
+        "zh": "",
+        "en": "We built NariQ: 3-bit-or-lower quantizations of Qwen3.8-27B that retain near-BF16 quality across agentic tasks, math, multilingual reasoning, and image understanding. To our knowledge, this is the first 3-bit-or-lower qu…"
+      },
+      "body": {
+        "zh": "",
+        "en": "We built NariQ: 3-bit-or-lower quantizations of Qwen3.8-27B that retain near-BF16 quality across agentic tasks, math, multilingual reasoning, and image understanding. To our knowledge, this is the first 3-bit-or-lower qu…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-11-23",
+      "link": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+      "archivedAt": "2026-11-24"
+    },
     {
       "slug": "fde-20261123-f053a9a1",
       "lang": "zh",
