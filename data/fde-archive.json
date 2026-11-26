@@ -1,7 +1,358 @@
 {
-  "updatedAt": "2026-11-24",
-  "total": 815,
+  "updatedAt": "2026-11-26",
+  "total": 828,
   "items": [
+    {
+      "slug": "fde-20261125-dac4bddf",
+      "lang": "zh",
+      "title": {
+        "zh": "零基础也能做开发，智元灵心平台一年孵化超3万个机器人智能体",
+        "en": ""
+      },
+      "summary": {
+        "zh": "智元推出行业首个开放且完整的具身智能生态技术体系AIMA",
+        "en": ""
+      },
+      "body": {
+        "zh": "智元推出行业首个开放且完整的具身智能生态技术体系AIMA",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-25",
+      "link": "https://www.qbitai.com/2026/11/512715.html",
+      "archivedAt": "2026-11-26"
+    },
+    {
+      "slug": "fde-20261125-13f6e232",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development."
+      },
+      "body": {
+        "zh": "",
+        "en": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-25",
+      "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+      "archivedAt": "2026-11-26"
+    },
+    {
+      "slug": "fde-20261125-357066a7",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work"
+      },
+      "summary": {
+        "zh": "",
+        "en": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
+      },
+      "body": {
+        "zh": "",
+        "en": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-25",
+      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "archivedAt": "2026-11-26"
+    },
+    {
+      "slug": "fde-20261125-318e5807",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse."
+      },
+      "body": {
+        "zh": "",
+        "en": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-25",
+      "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+      "archivedAt": "2026-11-26"
+    },
+    {
+      "slug": "fde-20261125-69fcd45d",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space"
+      },
+      "summary": {
+        "zh": "",
+        "en": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing t…"
+      },
+      "body": {
+        "zh": "",
+        "en": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing t…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-11-25",
+      "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+      "archivedAt": "2026-11-26"
+    },
+    {
+      "slug": "fde-20261125-78249468",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Amazon is reportedly in talks to end Muse AI shopping block"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of prod…"
+      },
+      "body": {
+        "zh": "",
+        "en": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of prod…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-11-25",
+      "link": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
+      "archivedAt": "2026-11-26"
+    },
+    {
+      "slug": "fde-20261125-c0f73220",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "The FCC has authorized SpaceX to deploy 1 million satellites"
+      },
+      "summary": {
+        "zh": "",
+        "en": "This constellation would increase the number of satellites in orbit by roughly 50-fold."
+      },
+      "body": {
+        "zh": "",
+        "en": "This constellation would increase the number of satellites in orbit by roughly 50-fold."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "feeds.arstechnica.com"
+      },
+      "date": "2026-11-25",
+      "link": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
+      "archivedAt": "2026-11-26"
+    },
+    {
+      "slug": "fde-20261125-5971658f",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "You can turn Claude artifacts into Windows and Mac apps now – here’s how"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Anthropic’s new ‘install as app’ feature makes it easy to turn your Claude artifacts into desktop apps on your computer – with some limitations."
+      },
+      "body": {
+        "zh": "",
+        "en": "Anthropic’s new ‘install as app’ feature makes it easy to turn your Claude artifacts into desktop apps on your computer – with some limitations."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "zdnet.com"
+      },
+      "date": "2026-11-25",
+      "link": "https://www.zdnet.com/innovation/claude-artifacts-desktop-apps-mac-windows/",
+      "archivedAt": "2026-11-26"
+    },
+    {
+      "slug": "fde-20261124-9215a84e",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Anthropic shares fall below IPO price, a worrying sign for AI startups"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Anthropic’s post-IPO slump could put pressure on AI startup valuations."
+      },
+      "body": {
+        "zh": "",
+        "en": "Anthropic’s post-IPO slump could put pressure on AI startup valuations."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-24",
+      "link": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+      "archivedAt": "2026-11-26"
+    },
+    {
+      "slug": "fde-20261124-b199d233",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Even the best AI agents struggle with everyday life"
+      },
+      "summary": {
+        "zh": "",
+        "en": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems."
+      },
+      "body": {
+        "zh": "",
+        "en": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-24",
+      "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
+      "archivedAt": "2026-11-26"
+    },
+    {
+      "slug": "fde-20261124-f9c62b2b",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent."
+      },
+      "body": {
+        "zh": "",
+        "en": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent."
+      },
+      "category": {
+        "zh": "",
+        "en": "Enterprise Adoption"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-24",
+      "link": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+      "archivedAt": "2026-11-26"
+    },
+    {
+      "slug": "fde-20261124-a681d369",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "I gave Gemini access to my Wallet, and it immediately started saving me money"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Gemini gave me a little tough love and told me what I needed to hear about my finances."
+      },
+      "body": {
+        "zh": "",
+        "en": "Gemini gave me a little tough love and told me what I needed to hear about my finances."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "zdnet.com"
+      },
+      "date": "2026-11-24",
+      "link": "https://www.zdnet.com/innovation/gemini-wallet-personal-intelligence/",
+      "archivedAt": "2026-11-26"
+    },
+    {
+      "slug": "fde-20261124-1046e394",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "How Gemini is changing the game for Golden State's organization and fans."
+      },
+      "summary": {
+        "zh": "",
+        "en": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
+      },
+      "body": {
+        "zh": "",
+        "en": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "blog.google"
+      },
+      "date": "2026-11-24",
+      "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "archivedAt": "2026-11-26"
+    },
     {
       "slug": "fde-20261123-5d009ca5",
       "lang": "zh",
