@@ -1,7 +1,277 @@
 {
-  "updatedAt": "2026-11-26",
-  "total": 828,
+  "updatedAt": "2026-11-27",
+  "total": 840,
   "items": [
+    {
+      "slug": "fde-20261126-56c45a99",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Grand Theft Auto VI proves why efficiency isn’t a virtue"
+      },
+      "summary": {
+        "zh": "",
+        "en": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
+      },
+      "body": {
+        "zh": "",
+        "en": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-26",
+      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "archivedAt": "2026-11-27"
+    },
+    {
+      "slug": "fde-20261126-4157f7ee",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Nvidia hits pause on chip shipments to Southeast Asia"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
+      },
+      "body": {
+        "zh": "",
+        "en": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-26",
+      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "archivedAt": "2026-11-27"
+    },
+    {
+      "slug": "fde-20261126-ec8ed644",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "42 state AGs are trying to stop Character.AI from selling users’ chats"
+      },
+      "summary": {
+        "zh": "",
+        "en": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs ac…"
+      },
+      "body": {
+        "zh": "",
+        "en": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs ac…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-11-26",
+      "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+      "archivedAt": "2026-11-27"
+    },
+    {
+      "slug": "fde-20261125-6b0019e4",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "AI data centers are becoming harder to build, and neoclouds are feeling it"
+      },
+      "summary": {
+        "zh": "",
+        "en": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land,…"
+      },
+      "body": {
+        "zh": "",
+        "en": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land,…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-25",
+      "link": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
+      "archivedAt": "2026-11-27"
+    },
+    {
+      "slug": "fde-20261125-f5c6d162",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Character.AI’s plan to auction off users’ private chats challenged by state AGs"
+      },
+      "summary": {
+        "zh": "",
+        "en": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said."
+      },
+      "body": {
+        "zh": "",
+        "en": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-25",
+      "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+      "archivedAt": "2026-11-27"
+    },
+    {
+      "slug": "fde-20261125-78163e4e",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed"
+      },
+      "summary": {
+        "zh": "",
+        "en": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances."
+      },
+      "body": {
+        "zh": "",
+        "en": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-25",
+      "link": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
+      "archivedAt": "2026-11-27"
+    },
+    {
+      "slug": "fde-20261125-4dda12ca",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Ars Live recap: Don’t expect military attacks on data centers to stop"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Militaries have many reasons to target data centers and the cloud in wartime."
+      },
+      "body": {
+        "zh": "",
+        "en": "Militaries have many reasons to target data centers and the cloud in wartime."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "feeds.arstechnica.com"
+      },
+      "date": "2026-11-25",
+      "link": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
+      "archivedAt": "2026-11-27"
+    },
+    {
+      "slug": "fde-20261125-7870945d",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Lead azide detonation sends clouds over Iowa as questions of health risks swirl"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Prior modeling estimated the plume would cover hundreds of square miles."
+      },
+      "body": {
+        "zh": "",
+        "en": "Prior modeling estimated the plume would cover hundreds of square miles."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "feeds.arstechnica.com"
+      },
+      "date": "2026-11-25",
+      "link": "https://arstechnica.com/health/2026/11/army-detonates-tons-of-lead-azide-as-local-residents-brace-for-toxic-plume/",
+      "archivedAt": "2026-11-27"
+    },
+    {
+      "slug": "fde-20261125-95ae8527",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "FCC approves SpaceX plan to put AI data centers in space"
+      },
+      "summary": {
+        "zh": "",
+        "en": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority."
+      },
+      "body": {
+        "zh": "",
+        "en": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-25",
+      "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
+      "archivedAt": "2026-11-27"
+    },
+    {
+      "slug": "fde-20261125-18a10113",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Todoist confirms 6% of customers’ details were stolen in data breach"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Todoist said a hacker gained access to its production systems and stole customer data, including email IDs, password hashes, and account creation dates."
+      },
+      "body": {
+        "zh": "",
+        "en": "Todoist said a hacker gained access to its production systems and stole customer data, including email IDs, password hashes, and account creation dates."
+      },
+      "category": {
+        "zh": "",
+        "en": "Enterprise Adoption"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-25",
+      "link": "https://techcrunch.com/2026/11/25/todoist-confirms-6-of-customers-details-were-stolen-in-data-breach/",
+      "archivedAt": "2026-11-27"
+    },
     {
       "slug": "fde-20261125-dac4bddf",
       "lang": "zh",
@@ -217,6 +487,60 @@
       "date": "2026-11-25",
       "link": "https://www.zdnet.com/innovation/claude-artifacts-desktop-apps-mac-windows/",
       "archivedAt": "2026-11-26"
+    },
+    {
+      "slug": "fde-20261124-d38fbc0c",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Meta brings its Muse AI assistant directly into Instagram DMs"
+      },
+      "summary": {
+        "zh": "",
+        "en": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent."
+      },
+      "body": {
+        "zh": "",
+        "en": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-24",
+      "link": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+      "archivedAt": "2026-11-27"
+    },
+    {
+      "slug": "fde-20261124-5cccc76e",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Maple raises $5.3M to build AI products that protect your data, even from itself"
+      },
+      "summary": {
+        "zh": "",
+        "en": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data."
+      },
+      "body": {
+        "zh": "",
+        "en": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-24",
+      "link": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+      "archivedAt": "2026-11-27"
     },
     {
       "slug": "fde-20261124-9215a84e",
