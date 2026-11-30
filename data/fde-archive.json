@@ -1,7 +1,466 @@
 {
-  "updatedAt": "2026-11-27",
-  "total": 840,
+  "updatedAt": "2026-11-30",
+  "total": 857,
   "items": [
+    {
+      "slug": "fde-20261130-686b30ec",
+      "lang": "zh",
+      "title": {
+        "zh": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+        "en": ""
+      },
+      "summary": {
+        "zh": "无须传统仿真器或真机，练好后直接部署",
+        "en": ""
+      },
+      "body": {
+        "zh": "无须传统仿真器或真机，练好后直接部署",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-30",
+      "link": "https://www.qbitai.com/2026/11/513865.html",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261130-a716be97",
+      "lang": "zh",
+      "title": {
+        "zh": "字节跳动发布音频创作模型Seed Audio 1.5",
+        "en": ""
+      },
+      "summary": {
+        "zh": "36氪获悉，字节跳动发布音频创作模型Seed Audio 1.5。Seed Audio 1.5新增视频参考和音频分轨能力，并将单次生成时长从2分钟提升至6分钟，还支持30个语种的视频翻配。",
+        "en": ""
+      },
+      "body": {
+        "zh": "36氪获悉，字节跳动发布音频创作模型Seed Audio 1.5。Seed Audio 1.5新增视频参考和音频分轨能力，并将单次生成时长从2分钟提升至6分钟，还支持30个语种的视频翻配。",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-30",
+      "link": "https://36kr.com/newsflashes/4091995962751622?f=rss",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261130-a8ea5cd3",
+      "lang": "zh",
+      "title": {
+        "zh": "阿里Accio启动品牌AI共建计划：首批拟邀100家品牌企业",
+        "en": ""
+      },
+      "summary": {
+        "zh": "36氪获悉，阿里巴巴全球B2B总裁张阔宣布，旗下全球电商AI工作台Accio启动品牌AI共建计划，首批拟邀100家品牌企业，由FDE团队上门共建，一对一共建可落地的AI方案，让AI从辅助问答进入品牌的增长和交付环节。",
+        "en": ""
+      },
+      "body": {
+        "zh": "36氪获悉，阿里巴巴全球B2B总裁张阔宣布，旗下全球电商AI工作台Accio启动品牌AI共建计划，首批拟邀100家品牌企业，由FDE团队上门共建，一对一共建可落地的AI方案，让AI从辅助问答进入品牌的增长和交付环节。",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-30",
+      "link": "https://36kr.com/newsflashes/4092013301922180?f=rss",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261130-ac59b65b",
+      "lang": "zh",
+      "title": {
+        "zh": "恒指收盘涨0.92%，半导体板块领涨",
+        "en": ""
+      },
+      "summary": {
+        "zh": "36氪获悉，恒指收盘涨0.92%，恒生科技指数涨0.93%；半导体板块领涨，兆易创新涨近15%，峰岹科技涨超13%，澜起科技涨超11%；硬件设备板块走强，长飞光纤光缆涨超13%，芯碁微装涨超9%，东方科脉涨超8%；日常消费零售板块跌幅居前，阿里健康、龙丰集团跌超3%，京东健康跌超1%；石油石化板块下挫，中华燃气、中国煤层气跌超2%，中国石油化工股份跌超1%；南向资金净买入52.96亿港元。",
+        "en": ""
+      },
+      "body": {
+        "zh": "36氪获悉，恒指收盘涨0.92%，恒生科技指数涨0.93%；半导体板块领涨，兆易创新涨近15%，峰岹科技涨超13%，澜起科技涨超11%；硬件设备板块走强，长飞光纤光缆涨超13%，芯碁微装涨超9%，东方科脉涨超8%；日常消费零售板块跌幅居前，阿里健康、龙丰集团跌超3%，京东健康跌超1%；石油石化板块下挫，中华燃气、中国煤层气跌超2%，中国石油化工股份跌超1%；南向资金净买入52.96亿港元。",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-30",
+      "link": "https://36kr.com/newsflashes/4091973516737155?f=rss",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261130-57b1a435",
+      "lang": "zh",
+      "title": {
+        "zh": "硬氪首发丨上交系物理AI公司获蚂蚁、元璟领投数亿元，数据综合成本低于行业30%",
+        "en": ""
+      },
+      "summary": {
+        "zh": "作者 | 邱晓芬 编辑 | 袁斯来 硬氪获悉，物理AI公司「RhOS」近期完成数亿元天使轮、Pre-A轮两轮融资。其中，天使轮由元璟资本领投，清流资本、无限基金SEE Fund、Implic Cap、上海交大菡源资产跟投；Pre-A轮由蚂蚁集团领投，拙朴投资跟投。 两轮资金将用于物理直觉模型研发、具身数据基础设施（Data Infra）的规模化建设，以及核心研发人才引入与场景验证。 「RhOS」是一家致力于构建机器人基础系统（Robot…",
+        "en": ""
+      },
+      "body": {
+        "zh": "作者 | 邱晓芬 编辑 | 袁斯来 硬氪获悉，物理AI公司「RhOS」近期完成数亿元天使轮、Pre-A轮两轮融资。其中，天使轮由元璟资本领投，清流资本、无限基金SEE Fund、Implic Cap、上海交大菡源资产跟投；Pre-A轮由蚂蚁集团领投，拙朴投资跟投。 两轮资金将用于物理直觉模型研发、具身数据基础设施（Data Infra）的规模化建设，以及核心研发人才引入与场景验证。 「RhOS」是一家致力于构建机器人基础系统（Robot…",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-30",
+      "link": "https://36kr.com/p/4091817594960259?f=rss",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261130-e13ff87a",
+      "lang": "zh",
+      "title": {
+        "zh": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+        "en": ""
+      },
+      "summary": {
+        "zh": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
+        "en": ""
+      },
+      "body": {
+        "zh": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-30",
+      "link": "https://www.qbitai.com/2026/11/513915.html",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261130-fb810f36",
+      "lang": "zh",
+      "title": {
+        "zh": "36氪首发丨药物化学博士做量子芯片，获国富量子等投资，已握数千万元订单",
+        "en": ""
+      },
+      "summary": {
+        "zh": "图源/企业 本文约 3100 字，建议阅读 8 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，量子计算芯片公司高维量芯（QubeChip）已完成首轮数千万元融资，此轮融资由产业资本国富量子（0290.HK）领投，晶凯资本、浩数资本、睿鸿量研等跟投。资金将主要用于商业交付芯片的订单锁定、流片厂商绑定，以及完成客户首轮交付。 高维量芯成立于2026年8月，定位为面向材料设计与化学领域的专用量子算法设计和芯片设计交付公司。公司同时布局超导与中性原…",
+        "en": ""
+      },
+      "body": {
+        "zh": "图源/企业 本文约 3100 字，建议阅读 8 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，量子计算芯片公司高维量芯（QubeChip）已完成首轮数千万元融资，此轮融资由产业资本国富量子（0290.HK）领投，晶凯资本、浩数资本、睿鸿量研等跟投。资金将主要用于商业交付芯片的订单锁定、流片厂商绑定，以及完成客户首轮交付。 高维量芯成立于2026年8月，定位为面向材料设计与化学领域的专用量子算法设计和芯片设计交付公司。公司同时布局超导与中性原…",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-30",
+      "link": "https://36kr.com/p/4091597237975682?f=rss",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261130-708dbd8b",
+      "lang": "zh",
+      "title": {
+        "zh": "财政部：1-10月，全国国有及国有控股企业营业总收入同比下降3.2%，利润总额同比增长1.3%",
+        "en": ""
+      },
+      "summary": {
+        "zh": "36氪获悉，财政部数据显示，1-10月，国有企业营业总收入666070.4亿元，同比下降3.2%。1-10月，国有企业利润总额35023.9亿元，同比增长1.3%。1-10月，国有企业应交税费51251.1亿元，同比增长4.4%。",
+        "en": ""
+      },
+      "body": {
+        "zh": "36氪获悉，财政部数据显示，1-10月，国有企业营业总收入666070.4亿元，同比下降3.2%。1-10月，国有企业利润总额35023.9亿元，同比增长1.3%。1-10月，国有企业应交税费51251.1亿元，同比增长4.4%。",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-30",
+      "link": "https://36kr.com/newsflashes/4092007305886339?f=rss",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261130-7eb54dee",
+      "lang": "zh",
+      "title": {
+        "zh": "温氏股份：控股子公司京海股份获新三板同意挂牌函",
+        "en": ""
+      },
+      "summary": {
+        "zh": "36氪获悉，温氏股份公告，公司控股子公司江苏京海农牧股份有限公司收到全国股转公司出具的同意挂牌函，同意其股票公开转让并在全国中小企业股份转让系统挂牌，交易方式为集合竞价。京海股份主营白羽肉鸡父母代种雏、商品代鸡苗的生产与销售。本次挂牌不影响公司对其控制权，有利于优化产业布局，提升资产估值与板块竞争力。",
+        "en": ""
+      },
+      "body": {
+        "zh": "36氪获悉，温氏股份公告，公司控股子公司江苏京海农牧股份有限公司收到全国股转公司出具的同意挂牌函，同意其股票公开转让并在全国中小企业股份转让系统挂牌，交易方式为集合竞价。京海股份主营白羽肉鸡父母代种雏、商品代鸡苗的生产与销售。本次挂牌不影响公司对其控制权，有利于优化产业布局，提升资产估值与板块竞争力。",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-30",
+      "link": "https://36kr.com/newsflashes/4091951096560000?f=rss",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261130-2aa0964f",
+      "lang": "zh",
+      "title": {
+        "zh": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+        "en": ""
+      },
+      "summary": {
+        "zh": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+        "en": ""
+      },
+      "body": {
+        "zh": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-30",
+      "link": "https://www.qbitai.com/2026/11/513820.html",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261130-f6a09bb9",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets"
+      },
+      "summary": {
+        "zh": "",
+        "en": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor."
+      },
+      "body": {
+        "zh": "",
+        "en": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-30",
+      "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261129-920a37fc",
+      "lang": "zh",
+      "title": {
+        "zh": "硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万",
+        "en": ""
+      },
+      "summary": {
+        "zh": "作者 | 邱晓芬 编辑 | 袁斯来 硬氪获悉，端侧大模型AI芯片公司「影微创新」半年累计融资规模超20亿，近期完成超10亿元C轮融资，本轮由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等跟投，老股东洪泰资本、泰达科投、深创投、锡创投、锡高投、弘毅资本等持续追加投资。 自2024年成立以来，「影微创新」已累计融资金额超30亿元，投资方涵盖头部及一线产业资本、央国企及地方国资平台与市场化投资机构等。 不同于传统厂商只提供底层算力，「影微…",
+        "en": ""
+      },
+      "body": {
+        "zh": "作者 | 邱晓芬 编辑 | 袁斯来 硬氪获悉，端侧大模型AI芯片公司「影微创新」半年累计融资规模超20亿，近期完成超10亿元C轮融资，本轮由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等跟投，老股东洪泰资本、泰达科投、深创投、锡创投、锡高投、弘毅资本等持续追加投资。 自2024年成立以来，「影微创新」已累计融资金额超30亿元，投资方涵盖头部及一线产业资本、央国企及地方国资平台与市场化投资机构等。 不同于传统厂商只提供底层算力，「影微…",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-11-29",
+      "link": "https://36kr.com/p/4090559552748169?f=rss",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261129-c0543d9c",
+      "lang": "zh",
+      "title": {
+        "zh": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+        "en": ""
+      },
+      "summary": {
+        "zh": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+        "en": ""
+      },
+      "body": {
+        "zh": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-11-29",
+      "link": "https://www.qbitai.com/2026/11/513753.html",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261129-ed5ce7a5",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Claude and I found a dwarf planet candidate"
+      },
+      "summary": {
+        "zh": "",
+        "en": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 349 # Comments: 140"
+      },
+      "body": {
+        "zh": "",
+        "en": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 349 # Comments: 140"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-11-29",
+      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261129-96e4e70c",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Anthropic has made a major breakthrough in theoretical cryptanalysis"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 428 # Comments: 372"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 428 # Comments: 372"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-11-29",
+      "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261128-84bbdd4d",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Anthropic denies that Claude is ‘trained to sabotage work’"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+      },
+      "body": {
+        "zh": "",
+        "en": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-28",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "archivedAt": "2026-11-30"
+    },
+    {
+      "slug": "fde-20261128-aca565b2",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+      },
+      "body": {
+        "zh": "",
+        "en": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+      },
+      "category": {
+        "zh": "",
+        "en": "AI Security"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-11-28",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "archivedAt": "2026-11-30"
+    },
     {
       "slug": "fde-20261126-56c45a99",
       "lang": "en",
