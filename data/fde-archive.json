@@ -1,7 +1,304 @@
 {
-  "updatedAt": "2026-12-01",
-  "total": 879,
+  "updatedAt": "2026-12-02",
+  "total": 891,
   "items": [
+    {
+      "slug": "fde-20261201-d22e9010",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find"
+      },
+      "summary": {
+        "zh": "",
+        "en": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
+      },
+      "body": {
+        "zh": "",
+        "en": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-01",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "archivedAt": "2026-12-02"
+    },
+    {
+      "slug": "fde-20261201-483b7d0e",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache Comments URL: https://news.ycombinator.com/item?id=50717029 Points: 326 # Comments: 141"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache Comments URL: https://news.ycombinator.com/item?id=50717029 Points: 326 # Comments: 141"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-12-01",
+      "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "archivedAt": "2026-12-02"
+    },
+    {
+      "slug": "fde-20261201-244c7239",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Anthropic seemed poised to end privacy — then its research dropped"
+      },
+      "summary": {
+        "zh": "",
+        "en": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI …"
+      },
+      "body": {
+        "zh": "",
+        "en": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI …"
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-12-01",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "archivedAt": "2026-12-02"
+    },
+    {
+      "slug": "fde-20261201-50d11736",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "You can now use Claude by talking to your Apple Watch"
+      },
+      "summary": {
+        "zh": "",
+        "en": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
+      },
+      "body": {
+        "zh": "",
+        "en": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-01",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "archivedAt": "2026-12-02"
+    },
+    {
+      "slug": "fde-20261201-5304a2ae",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Forget the hyperbole. Here's what Anthropic's encryption paper really means."
+      },
+      "summary": {
+        "zh": "",
+        "en": "New algorithm is wildly impractical. Here's why it matters anyway."
+      },
+      "body": {
+        "zh": "",
+        "en": "New algorithm is wildly impractical. Here's why it matters anyway."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "feeds.arstechnica.com"
+      },
+      "date": "2026-12-01",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "archivedAt": "2026-12-02"
+    },
+    {
+      "slug": "fde-20261201-0bbc6ea5",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’"
+      },
+      "summary": {
+        "zh": "",
+        "en": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
+      },
+      "body": {
+        "zh": "",
+        "en": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
+      },
+      "category": {
+        "zh": "",
+        "en": "Enterprise Adoption"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-01",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "archivedAt": "2026-12-02"
+    },
+    {
+      "slug": "fde-20261201-4ce6434c",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
+      },
+      "body": {
+        "zh": "",
+        "en": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-01",
+      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "archivedAt": "2026-12-02"
+    },
+    {
+      "slug": "fde-20261201-1478deb8",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "AI data startup Eon raises $250M at $7B valuation"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Eon has reached a $7 billion valuation a year after it hit $4 billion."
+      },
+      "body": {
+        "zh": "",
+        "en": "Eon has reached a $7 billion valuation a year after it hit $4 billion."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-01",
+      "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "archivedAt": "2026-12-02"
+    },
+    {
+      "slug": "fde-20261201-7b8272c2",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Muse Charm launches this week, and it’s going on sale today"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny …"
+      },
+      "body": {
+        "zh": "",
+        "en": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny …"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-12-01",
+      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "archivedAt": "2026-12-02"
+    },
+    {
+      "slug": "fde-20261201-d0416db6",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "CellGemma: Predicting cell responses to help accelerate cancer research"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/ Comments URL: https://news.ycombinator.com/item?id=50717614 Points: 178 # Comments: 43"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/ Comments URL: https://news.ycombinator.com/item?id=50717614 Points: 178 # Comments: 43"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-12-01",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "archivedAt": "2026-12-02"
+    },
+    {
+      "slug": "fde-20261201-e40137f6",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
+      },
+      "body": {
+        "zh": "",
+        "en": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
+      },
+      "category": {
+        "zh": "",
+        "en": "Regulation"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-01",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "archivedAt": "2026-12-02"
+    },
     {
       "slug": "fde-20261201-7ad794b5",
       "lang": "zh",
@@ -271,6 +568,33 @@
       "date": "2026-12-01",
       "link": "https://36kr.com/newsflashes/4092905668002305?f=rss",
       "archivedAt": "2026-12-01"
+    },
+    {
+      "slug": "fde-20261130-3591c063",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "We're rolling out a new model training control for Search Services History."
+      },
+      "summary": {
+        "zh": "",
+        "en": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+      },
+      "body": {
+        "zh": "",
+        "en": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "blog.google"
+      },
+      "date": "2026-11-30",
+      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "archivedAt": "2026-12-02"
     },
     {
       "slug": "fde-20261130-9bf55f3a",
