@@ -1,7 +1,655 @@
 {
-  "updatedAt": "2026-12-03",
-  "total": 915,
+  "updatedAt": "2026-12-05",
+  "total": 939,
   "items": [
+    {
+      "slug": "fde-20261204-78be9f55",
+      "lang": "zh",
+      "title": {
+        "zh": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+        "en": ""
+      },
+      "summary": {
+        "zh": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+        "en": ""
+      },
+      "body": {
+        "zh": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-12-04",
+      "link": "https://www.qbitai.com/2026/12/514926.html",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261204-cb000d8e",
+      "lang": "zh",
+      "title": {
+        "zh": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+        "en": ""
+      },
+      "summary": {
+        "zh": "让认知与“感知行动”高效协作",
+        "en": ""
+      },
+      "body": {
+        "zh": "让认知与“感知行动”高效协作",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-12-04",
+      "link": "https://www.qbitai.com/2026/12/514888.html",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261204-06a18717",
+      "lang": "zh",
+      "title": {
+        "zh": "热门中概股美股盘前普跌，理想汽车跌近3%",
+        "en": ""
+      },
+      "summary": {
+        "zh": "36氪获悉，热门中概股美股盘前普跌，截至发稿，百度、理想汽车跌近3%，阿里巴巴、哔哩哔哩跌超1%，小鹏集团跌0.97%，拼多多跌0.62%，蔚来跌0.39%，京东跌0.08%，网易涨0.22%。",
+        "en": ""
+      },
+      "body": {
+        "zh": "36氪获悉，热门中概股美股盘前普跌，截至发稿，百度、理想汽车跌近3%，阿里巴巴、哔哩哔哩跌超1%，小鹏集团跌0.97%，拼多多跌0.62%，蔚来跌0.39%，京东跌0.08%，网易涨0.22%。",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-04",
+      "link": "https://36kr.com/newsflashes/4097920445662213?f=rss",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261204-b699d210",
+      "lang": "zh",
+      "title": {
+        "zh": "联网问答Agent教育行业版本接入启元机器人生态",
+        "en": ""
+      },
+      "summary": {
+        "zh": "36氪获悉，近日，火山引擎旗下AI学习内容套件联网问答Agent教育行业版本正式加入启元机器人生态。联网问答Agent教育行业版本，拥有拍题答疑、作业批改等AI辅导能力，将通过OTA空中升级，陆续落地启元Q1和启元T1。",
+        "en": ""
+      },
+      "body": {
+        "zh": "36氪获悉，近日，火山引擎旗下AI学习内容套件联网问答Agent教育行业版本正式加入启元机器人生态。联网问答Agent教育行业版本，拥有拍题答疑、作业批改等AI辅导能力，将通过OTA空中升级，陆续落地启元Q1和启元T1。",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-04",
+      "link": "https://36kr.com/newsflashes/4097869805372418?f=rss",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261204-61f6da2b",
+      "lang": "zh",
+      "title": {
+        "zh": "36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
+        "en": ""
+      },
+      "summary": {
+        "zh": "作者 | 乔钰杰 编辑 | 袁斯来 本文约2900字，建议阅读7分钟 硬氪获悉，北京维泛智能科技有限公司（以下简称“维泛智能”）近日完成数亿元天使轮融资。本轮融资主要投资方包括老股东燕创集团（连续三轮投资）、乐聚系投资人，以及新股东同新汇金、中关村科学城、海棠基金、正轩资本、清流资本等。 维泛智能成立于2025年5月，孵化自北京大学类脑芯片实验室（PAICORE Lab），专注于具身智能“大小脑”融合芯片研发，致力于打造全国产化的机器人…",
+        "en": ""
+      },
+      "body": {
+        "zh": "作者 | 乔钰杰 编辑 | 袁斯来 本文约2900字，建议阅读7分钟 硬氪获悉，北京维泛智能科技有限公司（以下简称“维泛智能”）近日完成数亿元天使轮融资。本轮融资主要投资方包括老股东燕创集团（连续三轮投资）、乐聚系投资人，以及新股东同新汇金、中关村科学城、海棠基金、正轩资本、清流资本等。 维泛智能成立于2025年5月，孵化自北京大学类脑芯片实验室（PAICORE Lab），专注于具身智能“大小脑”融合芯片研发，致力于打造全国产化的机器人…",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-04",
+      "link": "https://36kr.com/p/4097308810003457?f=rss",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261204-ef6349ee",
+      "lang": "zh",
+      "title": {
+        "zh": "东信和平：数字人民币业务营收占比不足1‰",
+        "en": ""
+      },
+      "summary": {
+        "zh": "36氪获悉，东信和平发布股票交易异常波动公告，公司关注到市场近期对“数字货币”概念关注度较高。公司目前主营业务为智能卡和数字身份安全业务，为金融机构、通信运营商、政府机构、物联网设备生产及运营企业等客户提供智能卡、安全模块、平台软件、智能终端等数字安全产品和相关解决方案。截至2026年第三季度末，公司数字人民币相关业务实现的营业收入占公司当期营业收入比例不足1‰。公司主营业务未发生重大变化，基本面亦未发生重大变化。",
+        "en": ""
+      },
+      "body": {
+        "zh": "36氪获悉，东信和平发布股票交易异常波动公告，公司关注到市场近期对“数字货币”概念关注度较高。公司目前主营业务为智能卡和数字身份安全业务，为金融机构、通信运营商、政府机构、物联网设备生产及运营企业等客户提供智能卡、安全模块、平台软件、智能终端等数字安全产品和相关解决方案。截至2026年第三季度末，公司数字人民币相关业务实现的营业收入占公司当期营业收入比例不足1‰。公司主营业务未发生重大变化，基本面亦未发生重大变化。",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-04",
+      "link": "https://36kr.com/newsflashes/4097865991226627?f=rss",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261204-0242990d",
+      "lang": "zh",
+      "title": {
+        "zh": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+        "en": ""
+      },
+      "summary": {
+        "zh": "2026企业家博鳌论坛系列活动在海南博鳌举行",
+        "en": ""
+      },
+      "body": {
+        "zh": "2026企业家博鳌论坛系列活动在海南博鳌举行",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-12-04",
+      "link": "https://www.qbitai.com/2026/12/514935.html",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261204-3b3a2afe",
+      "lang": "zh",
+      "title": {
+        "zh": "2026年度36氪项目推荐卓越投资人评选开启！",
+        "en": ""
+      },
+      "summary": {
+        "zh": "36氪项目推荐2026年度卓越投资人榜单！ 2026年的创投市场，正在从规模扩张转向价值判断。随着一级市场回归理性，投资机构对项目的考察更加聚焦技术壁垒、产品能力与商业化进展，真正具备长期价值的项目，正成为资本关注的重点。 投资人、FA及产业从业者长期活跃在项目发现与推动的一线，既是优质项目的重要发现者，也是连接创业企业、资本与产业资源的关键力量。让这些项目获得更专业的市场表达，也是创投生态中不可忽视的一环。 好项目需要专业的发现者，也…",
+        "en": ""
+      },
+      "body": {
+        "zh": "36氪项目推荐2026年度卓越投资人榜单！ 2026年的创投市场，正在从规模扩张转向价值判断。随着一级市场回归理性，投资机构对项目的考察更加聚焦技术壁垒、产品能力与商业化进展，真正具备长期价值的项目，正成为资本关注的重点。 投资人、FA及产业从业者长期活跃在项目发现与推动的一线，既是优质项目的重要发现者，也是连接创业企业、资本与产业资源的关键力量。让这些项目获得更专业的市场表达，也是创投生态中不可忽视的一环。 好项目需要专业的发现者，也…",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-04",
+      "link": "https://36kr.com/p/4097811565167878?f=rss",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261204-69365097",
+      "lang": "zh",
+      "title": {
+        "zh": "圆桌对话：预见新场景——立足当下落地痛点，共同预见未来可能性 | 36氪 2026WISE商业之王大会",
+        "en": ""
+      },
+      "summary": {
+        "zh": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。 这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出…",
+        "en": ""
+      },
+      "body": {
+        "zh": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。 这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出…",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-04",
+      "link": "https://36kr.com/p/4097733899912192?f=rss",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261204-aee27556",
+      "lang": "zh",
+      "title": {
+        "zh": "不止看资讯，更要看懂市场｜36氪企业全情报社群招募中",
+        "en": ""
+      },
+      "summary": {
+        "zh": "市场信息瞬息万变，企业动态、行业变化、政策消息、热点事件……每天都有大量信息值得关注。 但真正有价值的，不只是看到信息，而是能及时获取重要动态，从海量资讯中找到值得关注的线索。 为此，36氪「企业全情报」开放社群招募，邀请关注企业发展、行业趋势和资本市场的朋友加入，一起获取市场信息、交流行业观点。 一、36氪企业全情报：让重要信息及时触达 36氪联合红麦聚信打造「企业全���报」，依托多年大数据积累，7×24小时追踪全网信息，覆盖权威媒…",
+        "en": ""
+      },
+      "body": {
+        "zh": "市场信息瞬息万变，企业动态、行业变化、政策消息、热点事件……每天都有大量信息值得关注。 但真正有价值的，不只是看到信息，而是能及时获取重要动态，从海量资讯中找到值得关注的线索。 为此，36氪「企业全情报」开放社群招募，邀请关注企业发展、行业趋势和资本市场的朋友加入，一起获取市场信息、交流行业观点。 一、36氪企业全情报：让重要信息及时触达 36氪联合红麦聚信打造「企业全���报」，依托多年大数据积累，7×24小时追踪全网信息，覆盖权威媒…",
+        "en": ""
+      },
+      "category": {
+        "zh": "政策合规",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-04",
+      "link": "https://36kr.com/p/4097288074249218?f=rss",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261204-2ad44b07",
+      "lang": "zh",
+      "title": {
+        "zh": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+        "en": ""
+      },
+      "summary": {
+        "zh": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
+        "en": ""
+      },
+      "body": {
+        "zh": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-12-04",
+      "link": "https://www.qbitai.com/2026/12/514932.html",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261204-3b0fa414",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "The biggest obstacle to runaway AI is paying for compute"
+      },
+      "summary": {
+        "zh": "",
+        "en": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+      },
+      "body": {
+        "zh": "",
+        "en": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+      },
+      "category": {
+        "zh": "",
+        "en": "Compensation"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-04",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261204-54ecf564",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "T. Rowe Price raises $880M for late-stage startups"
+      },
+      "summary": {
+        "zh": "",
+        "en": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public."
+      },
+      "body": {
+        "zh": "",
+        "en": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-04",
+      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261204-073814a7",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
+      },
+      "body": {
+        "zh": "",
+        "en": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-04",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261204-02491e1e",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "DoorDash systems were hacked using ‘automated AI tools’"
+      },
+      "summary": {
+        "zh": "",
+        "en": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems u…"
+      },
+      "body": {
+        "zh": "",
+        "en": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems u…"
+      },
+      "category": {
+        "zh": "",
+        "en": "AI Security"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-12-04",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261204-d62094af",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "83% of businesses delete data to cut costs – and most regret it, study shows"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Companies are deleting data to save money only to discover they need it later. Seagate’s new report reveals the costly consequences and why AI is changing the data retention equation."
+      },
+      "body": {
+        "zh": "",
+        "en": "Companies are deleting data to save money only to discover they need it later. Seagate’s new report reveals the costly consequences and why AI is changing the data retention equation."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "zdnet.com"
+      },
+      "date": "2026-12-04",
+      "link": "https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261203-55f63d93",
+      "lang": "zh",
+      "title": {
+        "zh": "独家｜字节Seed首次分享大模型技术思考和路线",
+        "en": ""
+      },
+      "summary": {
+        "zh": "文｜邓咏仪 张雨忻 编辑｜张雨忻 今年7月的Seed内部会议上，字节跳动高层明确“不蒸馏”引发关注。但他们怎样做出这个决定，有哪些考虑，并没有太多公开信息。 《智能涌现》了解到，字节跳动Seed管理层朱文佳今天在2026字节跳动奖学金活动的现场进一步回应了Seed为什么不蒸馏：一方面是难以持续，价值越来越低；另一方面在于，蒸馏会让团队无法获得连贯、完整的方法论和经验，很难做出创新成果。 朱文佳说，坚持自研也有风险，如果技术掉队或做不到领…",
+        "en": ""
+      },
+      "body": {
+        "zh": "文｜邓咏仪 张雨忻 编辑｜张雨忻 今年7月的Seed内部会议上，字节跳动高层明确“不蒸馏”引发关注。但他们怎样做出这个决定，有哪些考虑，并没有太多公开信息。 《智能涌现》了解到，字节跳动Seed管理层朱文佳今天在2026字节跳动奖学金活动的现场进一步回应了Seed为什么不蒸馏：一方面是难以持续，价值越来越低；另一方面在于，蒸馏会让团队无法获得连贯、完整的方法论和经验，很难做出创新成果。 朱文佳说，坚持自研也有风险，如果技术掉队或做不到领…",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-03",
+      "link": "https://36kr.com/p/4096279477109254?f=rss",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261203-c7441412",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Dew’s new web browser is an Arc alternative with AI agents"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
+      },
+      "body": {
+        "zh": "",
+        "en": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-03",
+      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261203-d044bfac",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "3 Gemini holiday trends — and prompts to try"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window wit…"
+      },
+      "body": {
+        "zh": "",
+        "en": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window wit…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "blog.google"
+      },
+      "date": "2026-12-03",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261203-412cd440",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Google has a new game-making tool for ‘co-creation’ with AI"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, i…"
+      },
+      "body": {
+        "zh": "",
+        "en": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, i…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-12-03",
+      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261203-4ca73a99",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Introducing mid-conversation instructions in the Gemini API"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Mid-conversation instruction and tool changes preview"
+      },
+      "body": {
+        "zh": "",
+        "en": "Mid-conversation instruction and tool changes preview"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "blog.google"
+      },
+      "date": "2026-12-03",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261203-70f9da63",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Huang explains why Nvidia banned Megaspeed in June 2025"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huan…"
+      },
+      "body": {
+        "zh": "",
+        "en": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huan…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-03",
+      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261203-edd8d489",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Aikido's revenue has grown 400% in 10 months to about $100 million."
+      },
+      "body": {
+        "zh": "",
+        "en": "Aikido's revenue has grown 400% in 10 months to about $100 million."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-03",
+      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "archivedAt": "2026-12-05"
+    },
+    {
+      "slug": "fde-20261203-f275fad2",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Inference startup Baseten raises $3B at $30B valuation"
+      },
+      "summary": {
+        "zh": "",
+        "en": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation."
+      },
+      "body": {
+        "zh": "",
+        "en": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-03",
+      "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "archivedAt": "2026-12-05"
+    },
     {
       "slug": "fde-20261202-84b7746a",
       "lang": "en",
