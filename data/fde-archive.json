@@ -1,7 +1,655 @@
 {
-  "updatedAt": "2026-12-05",
-  "total": 939,
+  "updatedAt": "2026-12-06",
+  "total": 963,
   "items": [
+    {
+      "slug": "fde-20261205-cf604668",
+      "lang": "zh",
+      "title": {
+        "zh": "硬氪首发丨浙大量子安全团队重构密码体系，获超亿融资，已接入国家电网",
+        "en": ""
+      },
+      "summary": {
+        "zh": "图源/企业 本文约 4600 字，建议阅读 11 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，抗量子计算密码（PQC）技术公司——杭州量安科技有限公司（下称“杭州量安”）近期已完成超亿元B轮及B+轮融资。本轮投资方包括隧道股份建元基金、中国电气装备科创基金、财通资本、三花弘道、本坚基金、台州科创、洪山资本、上城资本及杭州金投。本轮融资将重点用于抗量子计算密码核心技术研发（包括高性能密码产品、抗量子计算密码芯片、密码安全大模型等）、行业解决…",
+        "en": ""
+      },
+      "body": {
+        "zh": "图源/企业 本文约 4600 字，建议阅读 11 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，抗量子计算密码（PQC）技术公司——杭州量安科技有限公司（下称“杭州量安”）近期已完成超亿元B轮及B+轮融资。本轮投资方包括隧道股份建元基金、中国电气装备科创基金、财通资本、三花弘道、本坚基金、台州科创、洪山资本、上城资本及杭州金投。本轮融资将重点用于抗量子计算密码核心技术研发（包括高性能密码产品、抗量子计算密码芯片、密码安全大模型等）、行业解决…",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-05",
+      "link": "https://36kr.com/p/4098771042878469?f=rss",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-0604fdd1",
+      "lang": "zh",
+      "title": {
+        "zh": "“易中天”本周失血近200亿元",
+        "en": ""
+      },
+      "summary": {
+        "zh": "本周（11月30日至12月4日），主力资金呈现出明显的高低切换特征。前期热度较高、资金较为拥挤的AI硬件产业链（以部分光模块、PCB为代表）本周出现较大规模资金流出与股价调整；与此同时，以华为昇腾、信创为代表的国产算力方向，以及部分具备独立逻辑的个股则获得主力资金净流入。华为算力与信创成为本周吸金主阵地。信创IT服务商华胜天成获主力资金净流入13.30亿元，高居全市场榜首，本周大涨31.58%；国产计算机龙头中国长城获净流入11.30亿…",
+        "en": ""
+      },
+      "body": {
+        "zh": "本周（11月30日至12月4日），主力资金呈现出明显的高低切换特征。前期热度较高、资金较为拥挤的AI硬件产业链（以部分光模块、PCB为代表）本周出现较大规模资金流出与股价调整；与此同时，以华为昇腾、信创为代表的国产算力方向，以及部分具备独立逻辑的个股则获得主力资金净流入。华为算力与信创成为本周吸金主阵地。信创IT服务商华胜天成获主力资金净流入13.30亿元，高居全市场榜首，本周大涨31.58%；国产计算机龙头中国长城获净流入11.30亿…",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-05",
+      "link": "https://36kr.com/newsflashes/4098969117787400?f=rss",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-cdb81d1f",
+      "lang": "zh",
+      "title": {
+        "zh": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+        "en": ""
+      },
+      "summary": {
+        "zh": "Anthropic公开历代Claude训练底牌",
+        "en": ""
+      },
+      "body": {
+        "zh": "Anthropic公开历代Claude训练底牌",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-12-05",
+      "link": "https://www.qbitai.com/2026/12/515539.html",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-871c5712",
+      "lang": "zh",
+      "title": {
+        "zh": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+        "en": ""
+      },
+      "summary": {
+        "zh": "1999年，Agent就得有记忆了",
+        "en": ""
+      },
+      "body": {
+        "zh": "1999年，Agent就得有记忆了",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-12-05",
+      "link": "https://www.qbitai.com/2026/12/515519.html",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-a0cd8c64",
+      "lang": "zh",
+      "title": {
+        "zh": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+        "en": ""
+      },
+      "summary": {
+        "zh": "两条技术路线，寻找四维空间的反例",
+        "en": ""
+      },
+      "body": {
+        "zh": "两条技术路线，寻找四维空间的反例",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-12-05",
+      "link": "https://www.qbitai.com/2026/12/515507.html",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-bff167ad",
+      "lang": "zh",
+      "title": {
+        "zh": "Claude之父：黄仁勋是个贪婪的人",
+        "en": ""
+      },
+      "summary": {
+        "zh": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+        "en": ""
+      },
+      "body": {
+        "zh": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-12-05",
+      "link": "https://www.qbitai.com/2026/12/515393.html",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-30689dc2",
+      "lang": "zh",
+      "title": {
+        "zh": "中信建投：量子科技企业投融资爆发，建议关注核心零部件环节",
+        "en": ""
+      },
+      "summary": {
+        "zh": "36氪获悉，中信建投证券研报指出，量子科技企业投融资爆发，重点关注窄线宽激光器、稀释制冷机、低温同轴线缆等环节。当前一级的量子计算公司融资活跃，据不完全统计，2025年中国量子科技领域融资约30亿元，2026年上半年融资额已经超过140亿元，很多公司在A轮就能融到数亿元，整机厂融到钱后加大向上游采购，因此建议优先关注窄线宽激光器、稀释制冷机、低温同轴线缆等核心零部件环节。",
+        "en": ""
+      },
+      "body": {
+        "zh": "36氪获悉，中信建投证券研报指出，量子科技企业投融资爆发，重点关注窄线宽激光器、稀释制冷机、低温同轴线缆等环节。当前一级的量子计算公司融资活跃，据不完全统计，2025年中国量子科技领域融资约30亿元，2026年上半年融资额已经超过140亿元，很多公司在A轮就能融到数亿元，整机厂融到钱后加大向上游采购，因此建议优先关注窄线宽激光器、稀释制冷机、低温同轴线缆等核心零部件环节。",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-05",
+      "link": "https://36kr.com/newsflashes/4099122481480969?f=rss",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-282aad5d",
+      "lang": "zh",
+      "title": {
+        "zh": "三星电子正推进收购美国数据中心冷却设备企业Modexus Solutions",
+        "en": ""
+      },
+      "summary": {
+        "zh": "三星电子正推进收购美国数据中心冷却设备企业Modexus Solutions。据报道，三星电子已进入收购Modexus的最后谈判阶段。若交易落地，这将成为三星电子史上规模最大的并购案。三星此前最大一笔收购是2017年以约80亿美元收购美国汽车科技企业哈曼。（新浪财经）",
+        "en": ""
+      },
+      "body": {
+        "zh": "三星电子正推进收购美国数据中心冷却设备企业Modexus Solutions。据报道，三星电子已进入收购Modexus的最后谈判阶段。若交易落地，这将成为三星电子史上规模最大的并购案。三星此前最大一笔收购是2017年以约80亿美元收购美国汽车科技企业哈曼。（新浪财经）",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-05",
+      "link": "https://36kr.com/newsflashes/4098966333506822?f=rss",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-b6efc5e3",
+      "lang": "zh",
+      "title": {
+        "zh": "AI热潮催生“登月型富豪”，全球亿万富豪首次突破3000人",
+        "en": ""
+      },
+      "summary": {
+        "zh": "瑞士投资银行巨头瑞银集团（UBS）的一份年度报告显示，在人工智能（AI）热潮的推动下，全球亿万富豪（净资产达十亿美元）的数量在一年内激增逾13%，首次突破3000人。《2026年亿万富豪雄心报告》指出，这是五年来的最高年增长率，涵盖47个市场的3302位亿万富豪。相比之下，去年的亿万富豪人数增幅略低于9%。亿万富豪的总财富在一年内增长了近25%，达到创纪录的19.7万亿美元。其中三分之二的财富属于白手起家的富豪，主要涵盖科技、人工智能和…",
+        "en": ""
+      },
+      "body": {
+        "zh": "瑞士投资银行巨头瑞银集团（UBS）的一份年度报告显示，在人工智能（AI）热潮的推动下，全球亿万富豪（净资产达十亿美元）的数量在一年内激增逾13%，首次突破3000人。《2026年亿万富豪雄心报告》指出，这是五年来的最高年增长率，涵盖47个市场的3302位亿万富豪。相比之下，去年的亿万富豪人数增幅略低于9%。亿万富豪的总财富在一年内增长了近25%，达到创纪录的19.7万亿美元。其中三分之二的财富属于白手起家的富豪，主要涵盖科技、人工智能和…",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-05",
+      "link": "https://36kr.com/newsflashes/4098793423996160?f=rss",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-c9dc9bfb",
+      "lang": "zh",
+      "title": {
+        "zh": "半年股价大涨40%，国产「中女」品牌都想活成它",
+        "en": ""
+      },
+      "summary": {
+        "zh": "作者｜贺哲馨 编辑｜乔芊 寒潮中的另类 2026年行到尾声，时尚奢侈行业的融资气候和股价表现平平，但有一个品牌绝非并非其中之一。 Reformation在今年7月上市，这家主打美式复古时尚的女装品牌至今股价上涨了约40%，最新市值约为12亿美元。 相比科技公司，这一点市值显然不够看，但对比一下仅五年前排队上市的华尔街时尚宠儿们——Allbirds如今出售资产并转型AI、Farfetch退市，创始人至今还在应付和投资者的官司、Poshma…",
+        "en": ""
+      },
+      "body": {
+        "zh": "作者｜贺哲馨 编辑｜乔芊 寒潮中的另类 2026年行到尾声，时尚奢侈行业的融资气候和股价表现平平，但有一个品牌绝非并非其中之一。 Reformation在今年7月上市，这家主打美式复古时尚的女装品牌至今股价上涨了约40%，最新市值约为12亿美元。 相比科技公司，这一点市值显然不够看，但对比一下仅五年前排队上市的华尔街时尚宠儿们——Allbirds如今出售资产并转型AI、Farfetch退市，创始人至今还在应付和投资者的官司、Poshma…",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-05",
+      "link": "https://36kr.com/p/4096018274468613?f=rss",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-47a71a7d",
+      "lang": "zh",
+      "title": {
+        "zh": "国产储能产品海外爆单，储能产品订单火到按小时发货",
+        "en": ""
+      },
+      "summary": {
+        "zh": "今年以来，我国储能产品海外销售持续火热。深圳一家储能企业负责人介绍，“今年是史上卖得最好的，现在我们的产品在欧洲属于脱销的状态，原来我们是按天来排发运物流，但现在我们是按小时来发运的。”记者了解到，由于春节期间工厂放假、船期减少，海外客户通常提前下单，目前，已经有不少企业提前备货，部分企业明年一季度订单已经锁定。数据显示，今年前三季度全球储能电池出货量达779.9GWh（吉瓦时），同比增长73%，出货量前17名的企业中16家来自中国，合…",
+        "en": ""
+      },
+      "body": {
+        "zh": "今年以来，我国储能产品海外销售持续火热。深圳一家储能企业负责人介绍，“今年是史上卖得最好的，现在我们的产品在欧洲属于脱销的状态，原来我们是按天来排发运物流，但现在我们是按小时来发运的。”记者了解到，由于春节期间工厂放假、船期减少，海外客户通常提前下单，目前，已经有不少企业提前备货，部分企业明年一季度订单已经锁定。数据显示，今年前三季度全球储能电池出货量达779.9GWh（吉瓦时），同比增长73%，出货量前17名的企业中16家来自中国，合…",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-05",
+      "link": "https://36kr.com/newsflashes/4099121825465346?f=rss",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-c1c80895",
+      "lang": "zh",
+      "title": {
+        "zh": "国家级脑机接口数据中心启动筹建",
+        "en": ""
+      },
+      "summary": {
+        "zh": "在5日举行的浦江创新论坛2026脑机接口大会开幕式上，国家级脑机接口数据中心筹建启动。该数据中心是临港实验室牵头建设的脑机数据核心基础设施，依托高性能算力底座、自主可控的数据治理体系和行业级可信数据空间，汇聚多模态、全类型的脑机接口临床与科研数据，为全行业提供从数据全生命周期管理、隐私计算协同分析，到脑机接口基座模型训练等的一站式服务。（第一财经）",
+        "en": ""
+      },
+      "body": {
+        "zh": "在5日举行的浦江创新论坛2026脑机接口大会开幕式上，国家级脑机接口数据中心筹建启动。该数据中心是临港实验室牵头建设的脑机数据核心基础设施，依托高性能算力底座、自主可控的数据治理体系和行业级可信数据空间，汇聚多模态、全类型的脑机接口临床与科研数据，为全行业提供从数据全生命周期管理、隐私计算协同分析，到脑机接口基座模型训练等的一站式服务。（第一财经）",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-05",
+      "link": "https://36kr.com/newsflashes/4098968222598408?f=rss",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-8d99a060",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+      },
+      "summary": {
+        "zh": "",
+        "en": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 828 # Comments: 610"
+      },
+      "body": {
+        "zh": "",
+        "en": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 828 # Comments: 610"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-12-05",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-52aaaf59",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+      },
+      "summary": {
+        "zh": "",
+        "en": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+      },
+      "body": {
+        "zh": "",
+        "en": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+      },
+      "category": {
+        "zh": "",
+        "en": "AI Security"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-05",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-bb9593d7",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography"
+      },
+      "summary": {
+        "zh": "",
+        "en": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph…"
+      },
+      "body": {
+        "zh": "",
+        "en": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Regulation"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-12-05",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-dc344d74",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Pebble’s $75 ring puts AI agents at your fingertips"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI."
+      },
+      "body": {
+        "zh": "",
+        "en": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-05",
+      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-26b917b2",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 8 # Comments: 1"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 8 # Comments: 1"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-12-05",
+      "link": "https://d20bench.com",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-cd3214fa",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Anthropic is not living up to its ideals"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 224 # Comments: 154"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 224 # Comments: 154"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-12-05",
+      "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-c6c66ced",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://kidger.site/thoughts/just-know-stuff/ Comments URL: https://news.ycombinator.com/item?id=50773386 Points: 82 # Comments: 38"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://kidger.site/thoughts/just-know-stuff/ Comments URL: https://news.ycombinator.com/item?id=50773386 Points: 82 # Comments: 38"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-12-05",
+      "link": "https://kidger.site/thoughts/just-know-stuff/",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-96770f6f",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Point…"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Point…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-12-05",
+      "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-f17eeb94",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "How to train your robot, with Odyssey CEO Oliver Cameron"
+      },
+      "summary": {
+        "zh": "",
+        "en": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots an…"
+      },
+      "body": {
+        "zh": "",
+        "en": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots an…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-12-05",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261205-75babde0",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "OpenAI’s annualized revenue reportedly hovers at $50B"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+      },
+      "body": {
+        "zh": "",
+        "en": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-05",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261204-b8ba4f47",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "India gives global startup investors a clearer tax playbook after Tiger Global setback"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India."
+      },
+      "body": {
+        "zh": "",
+        "en": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-04",
+      "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "archivedAt": "2026-12-06"
+    },
+    {
+      "slug": "fde-20261204-ec0c316e",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Data centers and startups face big changes with new permitting bill"
+      },
+      "summary": {
+        "zh": "",
+        "en": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike."
+      },
+      "body": {
+        "zh": "",
+        "en": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike."
+      },
+      "category": {
+        "zh": "",
+        "en": "Talent Market"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-04",
+      "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "archivedAt": "2026-12-06"
+    },
     {
       "slug": "fde-20261204-78be9f55",
       "lang": "zh",
