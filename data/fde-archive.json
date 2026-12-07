@@ -1,7 +1,601 @@
 {
-  "updatedAt": "2026-12-06",
-  "total": 963,
+  "updatedAt": "2026-12-07",
+  "total": 985,
   "items": [
+    {
+      "slug": "fde-20261207-5460628b",
+      "lang": "zh",
+      "title": {
+        "zh": "GPU助量子计算机实时捕获并纠正错误",
+        "en": ""
+      },
+      "summary": {
+        "zh": "据报道，美国量子公司Quantinuum的一项最新实验表明，对训练和部署人工智能（AI）系统至关重要的图形处理单元（GPU），在推动量子计算机走向实用化方面大有可为，因为它们不仅性能卓越，且编程难度相对较低。该公司首次利用英伟达公司的GPU，使其量子计算机具备了实时捕获并纠正自身错误的能力。（财联社）",
+        "en": ""
+      },
+      "body": {
+        "zh": "据报道，美国量子公司Quantinuum的一项最新实验表明，对训练和部署人工智能（AI）系统至关重要的图形处理单元（GPU），在推动量子计算机走向实用化方面大有可为，因为它们不仅性能卓越，且编程难度相对较低。该公司首次利用英伟达公司的GPU，使其量子计算机具备了实时捕获并纠正自身错误的能力。（财联社）",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-07",
+      "link": "https://36kr.com/newsflashes/4101364256441602?f=rss",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261207-816c8a2f",
+      "lang": "zh",
+      "title": {
+        "zh": "比特币止住四连跌，Anthropic和OpenAI表示将加快系统迁移",
+        "en": ""
+      },
+      "summary": {
+        "zh": "比特币周日止住连续四天累计近30%的跌势。此前，市场担忧人工智能和量子计算可能威胁数字资产未来的安全性，导致这种最早的加密货币跌至近三年低点。比特币周日一度上涨8.3%，至47247美元，仍较2025年10月创下的约126000美元历史高点下跌约60%，成为这种自2009年初问世以来经常大幅波动的代币所经历的最严重熊市之一。周六，Anthropic PBC和OpenAI表示，鉴于目前的互联网安全标准新近被发现存在弱点，两家公司将加快旗下…",
+        "en": ""
+      },
+      "body": {
+        "zh": "比特币周日止住连续四天累计近30%的跌势。此前，市场担忧人工智能和量子计算可能威胁数字资产未来的安全性，导致这种最早的加密货币跌至近三年低点。比特币周日一度上涨8.3%，至47247美元，仍较2025年10月创下的约126000美元历史高点下跌约60%，成为这种自2009年初问世以来经常大幅波动的代币所经历的最严重熊市之一。周六，Anthropic PBC和OpenAI表示，鉴于目前的互联网安全标准新近被发现存在弱点，两家公司将加快旗下…",
+        "en": ""
+      },
+      "category": {
+        "zh": "安全",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-07",
+      "link": "https://36kr.com/newsflashes/4101362012963846?f=rss",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261207-91f928cc",
+      "lang": "zh",
+      "title": {
+        "zh": "东北全面振兴十年，累计进出口近12万亿元",
+        "en": ""
+      },
+      "summary": {
+        "zh": "加快东北老工业基地全面振兴是完善我国对外开放战略布局的重要部署。全面深化改革、扩大开放是振兴东北老工业基地的治本之策。沈阳海关数据显示，东北全面振兴建设十年来，累计进出口近12万亿元，呈现出增长平稳、结构趋好、动能向新的发展态势。十年来，东北地区着力打造我国向北开放的重要窗口，外贸规模持续扩容，累计进出口11.93万亿元，进出口值由2016年的超8000亿元增至2025年超1.2万亿元。今年前10个月，东北地区进出口总值1.1万亿元，相…",
+        "en": ""
+      },
+      "body": {
+        "zh": "加快东北老工业基地全面振兴是完善我国对外开放战略布局的重要部署。全面深化改革、扩大开放是振兴东北老工业基地的治本之策。沈阳海关数据显示，东北全面振兴建设十年来，累计进出口近12万亿元，呈现出增长平稳、结构趋好、动能向新的发展态势。十年来，东北地区着力打造我国向北开放的重要窗口，外贸规模持续扩容，累计进出口11.93万亿元，进出口值由2016年的超8000亿元增至2025年超1.2万亿元。今年前10个月，东北地区进出口总值1.1万亿元，相…",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-07",
+      "link": "https://36kr.com/newsflashes/4101379877438729?f=rss",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261207-34852ea4",
+      "lang": "zh",
+      "title": {
+        "zh": "特斯拉：正考虑将人工智能芯片用于汽车，但可能缩短车辆续航里程",
+        "en": ""
+      },
+      "summary": {
+        "zh": "特斯拉正考虑将主要为其Optimus人形机器人和数据中心设计的人工智能芯片适配用于汽车，但这些芯片功耗更高，可能缩短车辆续航里程。（新浪财经）",
+        "en": ""
+      },
+      "body": {
+        "zh": "特斯拉正考虑将主要为其Optimus人形机器人和数据中心设计的人工智能芯片适配用于汽车，但这些芯片功耗更高，可能缩短车辆续航里程。（新浪财经）",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-07",
+      "link": "https://36kr.com/newsflashes/4101367981819141?f=rss",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261207-8d3349c3",
+      "lang": "zh",
+      "title": {
+        "zh": "电子板块热度居前，私募11月调研近3000次",
+        "en": ""
+      },
+      "summary": {
+        "zh": "私募排排网数据显示，11月私募参与A股上市公司调研合计近3000次，涉及近500家上市公司。从行业分布来看，电子板块备受青睐，尤其是订单情况积极、业绩亮眼的标的获私募“扎堆”调研。在业内人士看来，经过前期调整，AI产业链中估值合理或低估的个股显著增多，科技板块行情有望进入基本面导向的新阶段，业绩兑现能力强的优质公司值得关注。（上证报）",
+        "en": ""
+      },
+      "body": {
+        "zh": "私募排排网数据显示，11月私募参与A股上市公司调研合计近3000次，涉及近500家上市公司。从行业分布来看，电子板块备受青睐，尤其是订单情况积极、业绩亮眼的标的获私募“扎堆”调研。在业内人士看来，经过前期调整，AI产业链中估值合理或低估的个股显著增多，科技板块行情有望进入基本面导向的新阶段，业绩兑现能力强的优质公司值得关注。（上证报）",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-07",
+      "link": "https://36kr.com/newsflashes/4101365624423426?f=rss",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261207-52362a54",
+      "lang": "zh",
+      "title": {
+        "zh": "回购增持同步发力，北交所公司积极提振信心",
+        "en": ""
+      },
+      "summary": {
+        "zh": "近期，北交所上市公司回购、重要股东增持动作密集落地，瑞华技术、利通科技相继抛出股份回购方案，广信科技等公司重要股东推出增持计划。北交所市场正在形成“公司回购+股东增持”双向发力的格局。多位受访专家认为，一系列真金白银的操作，既是上市公司对自身长期价值的认可，也在持续完善长效激励机制，丰富投资者回报方式，折射出北交所市场生态不断优化的积极变化。对于北交所这类以创新型中小企业为主的市场，合理的回购增持安排，有助于推动价值回归，改善市场定价，…",
+        "en": ""
+      },
+      "body": {
+        "zh": "近期，北交所上市公司回购、重要股东增持动作密集落地，瑞华技术、利通科技相继抛出股份回购方案，广信科技等公司重要股东推出增持计划。北交所市场正在形成“公司回购+股东增持”双向发力的格局。多位受访专家认为，一系列真金白银的操作，既是上市公司对自身长期价值的认可，也在持续完善长效激励机制，丰富投资者回报方式，折射出北交所市场生态不断优化的积极变化。对于北交所这类以创新型中小企业为主的市场，合理的回购增持安排，有助于推动价值回归，改善市场定价，…",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-07",
+      "link": "https://36kr.com/newsflashes/4101376769360901?f=rss",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261207-7d2a5c08",
+      "lang": "zh",
+      "title": {
+        "zh": "“矿紧冶松”短期难扭转，倒逼铜产业创新突围",
+        "en": ""
+      },
+      "summary": {
+        "zh": "铜价高位震荡之下，深度“负加工费”撕开了铜产业链上下游利润失衡的口子。卓创资讯监测数据显示，2026年铜现货加工费跌入负值，外购精矿冶炼企业亏损压力持续放大，矿端供给不足、冶炼产能持续扩张的结构性错配，推动利润大幅向资源端集中。面对当前失衡格局，铜产业链上下游积极谋变，通过稳原料供给、优化采购策略、灵活排产、加码高端铜材研发落地对冲风险。行业人士认为，短期“矿紧冶松”格局难快速逆转，行业突围核心是把握算力、储能增量机遇，向高端化转型，构…",
+        "en": ""
+      },
+      "body": {
+        "zh": "铜价高位震荡之下，深度“负加工费”撕开了铜产业链上下游利润失衡的口子。卓创资讯监测数据显示，2026年铜现货加工费跌入负值，外购精矿冶炼企业亏损压力持续放大，矿端供给不足、冶炼产能持续扩张的结构性错配，推动利润大幅向资源端集中。面对当前失衡格局，铜产业链上下游积极谋变，通过稳原料供给、优化采购策略、灵活排产、加码高端铜材研发落地对冲风险。行业人士认为，短期“矿紧冶松”格局难快速逆转，行业突围核心是把握算力、储能增量机遇，向高端化转型，构…",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-07",
+      "link": "https://36kr.com/newsflashes/4101368958616841?f=rss",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261207-04dd35bc",
+      "lang": "zh",
+      "title": {
+        "zh": "猎奇智能：12月8日在创业板上市",
+        "en": ""
+      },
+      "summary": {
+        "zh": "36氪获悉，猎奇智能公告，公司首次公开发行的股票将于2026年12月8日在深圳证券交易所创业板上市。本次发行价格为97.53元/股，发行后总股本为5500.00万股，其中无限售流通股为914.1014万股，占发行后总股本的16.62%。公司所属行业为专用设备制造业，本次发行对应2025年扣非前后孰低归母净利润摊薄后市盈率为31.30倍，低于行业最近一个月静态平均市盈率36.46倍。",
+        "en": ""
+      },
+      "body": {
+        "zh": "36氪获悉，猎奇智能公告，公司首次公开发行的股票将于2026年12月8日在深圳证券交易所创业板上市。本次发行价格为97.53元/股，发行后总股本为5500.00万股，其中无限售流通股为914.1014万股，占发行后总股本的16.62%。公司所属行业为专用设备制造业，本次发行对应2025年扣非前后孰低归母净利润摊薄后市盈率为31.30倍，低于行业最近一个月静态平均市盈率36.46倍。",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-07",
+      "link": "https://36kr.com/newsflashes/4101349087806472?f=rss",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261206-dfa3e85d",
+      "lang": "zh",
+      "title": {
+        "zh": "36氪首发丨前LV高管做智能穿戴饰品品牌，获希扬资本投资",
+        "en": ""
+      },
+      "summary": {
+        "zh": "图源/企业 本文约 2100 字，建议阅读 5 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，智能穿戴公司蓝戒科技（品牌Riingvo）近期已完成千万级别天使轮融资，投资方为希扬资本。本轮资金将主要用于产品研发、产能升级，以及AI能力的持续打磨和品牌建设。 Riingvo是一家面向女性的新一代智能饰品品牌，以“贴身饰品的智能化升级”为定位，将珠宝工艺、设计审美与智能科技相融合，已于今年9月率先推出智能情绪戒指系列产品。 创始人徐嫣云（Ire…",
+        "en": ""
+      },
+      "body": {
+        "zh": "图源/企业 本文约 2100 字，建议阅读 5 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，智能穿戴公司蓝戒科技（品牌Riingvo）近期已完成千万级别天使轮融资，投资方为希扬资本。本轮资金将主要用于产品研发、产能升级，以及AI能力的持续打磨和品牌建设。 Riingvo是一家面向女性的新一代智能饰品品牌，以“贴身饰品的智能化升级”为定位，将珠宝工艺、设计审美与智能科技相融合，已于今年9月率先推出智能情绪戒指系列产品。 创始人徐嫣云（Ire…",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-06",
+      "link": "https://36kr.com/p/4099771664581636?f=rss",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261206-a30c0cba",
+      "lang": "zh",
+      "title": {
+        "zh": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+        "en": ""
+      },
+      "summary": {
+        "zh": "Agent框架也有苦涩的教训",
+        "en": ""
+      },
+      "body": {
+        "zh": "Agent框架也有苦涩的教训",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-12-06",
+      "link": "https://www.qbitai.com/2026/12/515599.html",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261206-cf853ccf",
+      "lang": "zh",
+      "title": {
+        "zh": "科氪|科技深马，敢想敢不同，2026荣耀深圳马拉松今日开跑",
+        "en": ""
+      },
+      "summary": {
+        "zh": "12月6日， 2026荣耀深圳马拉松正式开赛，城市赛道再次迎来全球3万名跑者，科技与体育在奔跑中同频共振。作为连续五年冠名赞助深圳马拉松的高新科技企业，本次荣耀携荣耀手表6 Pro等全场景智慧生态全程护航，与跑友并肩奔跑、见证佳绩，让硬核科技更有温度地融入大众运动，全场景守护每一次突破。 官方图片 五年同行深马，荣耀以全场景科技全面护航 作为扎根深圳的高新技术企业代表，2026年荣耀已连续五年冠名赞助深圳马拉松，从初次登场的品牌亮相，到…",
+        "en": ""
+      },
+      "body": {
+        "zh": "12月6日， 2026荣耀深圳马拉松正式开赛，城市赛道再次迎来全球3万名跑者，科技与体育在奔跑中同频共振。作为连续五年冠名赞助深圳马拉松的高新科技企业，本次荣耀携荣耀手表6 Pro等全场景智慧生态全程护航，与跑友并肩奔跑、见证佳绩，让硬核科技更有温度地融入大众运动，全场景守护每一次突破。 官方图片 五年同行深马，荣耀以全场景科技全面护航 作为扎根深圳的高新技术企业代表，2026年荣耀已连续五年冠名赞助深圳马拉松，从初次登场的品牌亮相，到…",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-06",
+      "link": "https://36kr.com/p/4100561681679361?f=rss",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261206-4a23c0c1",
+      "lang": "zh",
+      "title": {
+        "zh": "清华系具身智能公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
+        "en": ""
+      },
+      "summary": {
+        "zh": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，具身智能公司「鹿明机器人」近日完成数亿元A+轮融资，本轮由中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等投资方联合投资。资金将主要用于机器人技能生产系统研发、机器人本体量产与新产品开发，以及高价值产业场景的规模化拓展。 从本轮投资方结构来看，当中涵盖了金融机构、产业资本以及“国家队”基金等不同类型机构。除资金支持外，这些机构在产业资源、资本市场专业能力、供应链和技术协同等方面的积累，有望为…",
+        "en": ""
+      },
+      "body": {
+        "zh": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，具身智能公司「鹿明机器人」近日完成数亿元A+轮融资，本轮由中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等投资方联合投资。资金将主要用于机器人技能生产系统研发、机器人本体量产与新产品开发，以及高价值产业场景的规模化拓展。 从本轮投资方结构来看，当中涵盖了金融机构、产业资本以及“国家队”基金等不同类型机构。除资金支持外，这些机构在产业资源、资本市场专业能力、供应链和技术协同等方面的积累，有望为…",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-06",
+      "link": "https://36kr.com/p/4097714827166729?f=rss",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261206-8765caf5",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Apple could build an App Store for AI agents"
+      },
+      "summary": {
+        "zh": "",
+        "en": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t…"
+      },
+      "body": {
+        "zh": "",
+        "en": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-12-06",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261206-26ab21c5",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Claude now burns your own tokens preparing bug reports for Anthropic"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 60 # Comments: 17"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 60 # Comments: 17"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-12-06",
+      "link": "https://twitter.com/game00dev/status/2129709935953076495",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261206-7b9a5938",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Learnings from running an LLM honeypot network"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 60 # Comments: 11"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 60 # Comments: 11"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-12-06",
+      "link": "https://vectoral.com/blog/llm-honeypot-network",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261206-93349a6a",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "LLM UI smells and how to avoid them"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 645 # Comments: 271"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 645 # Comments: 271"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-12-06",
+      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261206-768d6ffa",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Anything is recommending that its app-building customers migrate to rival Replit."
+      },
+      "body": {
+        "zh": "",
+        "en": "Anything is recommending that its app-building customers migrate to rival Replit."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-06",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261206-f4adf6e9",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 47 # Comments: 6"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 47 # Comments: 6"
+      },
+      "category": {
+        "zh": "",
+        "en": "Enterprise Adoption"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-12-06",
+      "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261206-83d0296f",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Making open-source models reliable research assistants for mathematicians"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 737 # Comments: 279"
+      },
+      "body": {
+        "zh": "",
+        "en": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 737 # Comments: 279"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "hnrss.org"
+      },
+      "date": "2026-12-06",
+      "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261206-5aa131f2",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+      },
+      "body": {
+        "zh": "",
+        "en": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-06",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261206-040123f2",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
+      },
+      "body": {
+        "zh": "",
+        "en": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
+      },
+      "category": {
+        "zh": "",
+        "en": "Talent Market"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-06",
+      "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "archivedAt": "2026-12-07"
+    },
+    {
+      "slug": "fde-20261205-dffe6a10",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Brooklyn art space faces backlash after hosting Palantir holiday party"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have…"
+      },
+      "body": {
+        "zh": "",
+        "en": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-12-05",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "archivedAt": "2026-12-07"
+    },
     {
       "slug": "fde-20261205-cf604668",
       "lang": "zh",
