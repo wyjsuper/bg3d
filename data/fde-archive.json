@@ -1,7 +1,520 @@
 {
-  "updatedAt": "2026-12-07",
-  "total": 985,
+  "updatedAt": "2026-12-08",
+  "total": 1004,
   "items": [
+    {
+      "slug": "fde-20261208-935bbb0a",
+      "lang": "zh",
+      "title": {
+        "zh": "消息称亚马逊有望赢得英国数据中心项目竞标，Anthropic退出",
+        "en": ""
+      },
+      "summary": {
+        "zh": "据报道，亚马逊有望赢得与谷歌及OpenAI的竞标，在英格兰东北部蒂赛德一处旧钢厂地块兴建数据中心。报道称，该项目计划选址于占地220英亩的前雷德卡钢铁厂旧址；有关中标方的公告最快可能在下周末发布。据消息人士称，Anthropic本被寄望于主导该开发项目，但目前已退出了与南蒂斯开发公司的独家谈判。（新浪财经）",
+        "en": ""
+      },
+      "body": {
+        "zh": "据报道，亚马逊有望赢得与谷歌及OpenAI的竞标，在英格兰东北部蒂赛德一处旧钢厂地块兴建数据中心。报道称，该项目计划选址于占地220英亩的前雷德卡钢铁厂旧址；有关中标方的公告最快可能在下周末发布。据消息人士称，Anthropic本被寄望于主导该开发项目，但目前已退出了与南蒂斯开发公司的独家谈判。（新浪财经）",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-08",
+      "link": "https://36kr.com/newsflashes/4102818600388352?f=rss",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261208-0bbc876b",
+      "lang": "zh",
+      "title": {
+        "zh": "Jane Street拟购入CoreWeave发行的30亿美元股权及认股权证",
+        "en": ""
+      },
+      "summary": {
+        "zh": "12月7日，人工智能云服务商CoreWeave宣布，已为30亿美元股权发行定价，计划发行700万股A类普通股及4300万份预融资认股权证，发行价均为每股60美元，另发行5000万份可分离认股权证，行权价为每股95美元。上述证券将由Jane Street从承销商处购入，交易预计于12月9日完成。Jane Street表示，此次投资体现了其对CoreWeave持续满足AI基础设施需求能力的信心。（界面）",
+        "en": ""
+      },
+      "body": {
+        "zh": "12月7日，人工智能云服务商CoreWeave宣布，已为30亿美元股权发行定价，计划发行700万股A类普通股及4300万份预融资认股权证，发行价均为每股60美元，另发行5000万份可分离认股权证，行权价为每股95美元。上述证券将由Jane Street从承销商处购入，交易预计于12月9日完成。Jane Street表示，此次投资体现了其对CoreWeave持续满足AI基础设施需求能力的信心。（界面）",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-08",
+      "link": "https://36kr.com/newsflashes/4102757964105480?f=rss",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261208-02458b22",
+      "lang": "zh",
+      "title": {
+        "zh": "AI新工具可揭示细菌蛋白质未知功能",
+        "en": ""
+      },
+      "summary": {
+        "zh": "瑞典于默奥大学、德国马克斯·普朗克生物化学研究所与苏黎世联邦理工学院科学家携手，开发出一种名为“深度表达结构”（DeepEST）的新型人工智能（AI）工具。该工具通过将蛋白质结构信息与其基因在特定压力下的激活模式相结合，可揭示传统方法难以发现的细菌蛋白质的生物功能。相关论文发表于最新一期《基因组研究》杂志。（科技日报）",
+        "en": ""
+      },
+      "body": {
+        "zh": "瑞典于默奥大学、德国马克斯·普朗克生物化学研究所与苏黎世联邦理工学院科学家携手，开发出一种名为“深度表达结构”（DeepEST）的新型人工智能（AI）工具。该工具通过将蛋白质结构信息与其基因在特定压力下的激活模式相结合，可揭示传统方法难以发现的细菌蛋白质的生物功能。相关论文发表于最新一期《基因组研究》杂志。（科技日报）",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-08",
+      "link": "https://36kr.com/newsflashes/4102772921992712?f=rss",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261208-ed906e40",
+      "lang": "zh",
+      "title": {
+        "zh": "芝商所推出美国国债现券清算服务，挑战FICC长期主导地位",
+        "en": ""
+      },
+      "summary": {
+        "zh": "芝商所正在推出美国国债清算所，希望凭借其在期货交易领域的主导地位，为投资者提高交易效率，同时在长期由固定收益清算公司（FICC）主导的市场中争取业务。芝商所首席运营官Suzanne Sprague表示，其新设立的清算部门周一正式开始为美国国债现券交易和回购协议提供清算服务，上线时已有六家清算会员获批。（新浪财经）",
+        "en": ""
+      },
+      "body": {
+        "zh": "芝商所正在推出美国国债清算所，希望凭借其在期货交易领域的主导地位，为投资者提高交易效率，同时在长期由固定收益清算公司（FICC）主导的市场中争取业务。芝商所首席运营官Suzanne Sprague表示，其新设立的清算部门周一正式开始为美国国债现券交易和回购协议提供清算服务，上线时已有六家清算会员获批。（新浪财经）",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-08",
+      "link": "https://36kr.com/newsflashes/4102760010794756?f=rss",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261208-58105106",
+      "lang": "zh",
+      "title": {
+        "zh": "从“签单”走向“交作业”，算力订单进入兑现期",
+        "en": ""
+      },
+      "summary": {
+        "zh": "12月6日，行云科技对外公告，今年公司累计公告披露的算力相关订单规模已超过200亿元。此前，迈信林与行云科技同步公告，解除今年6月签署的总额约8.9亿元算力服务器采购合同，要求行云科技于12月11日前一次性返还订金2.6688亿元并支付违约金。今年以来，多家上市公司对外披露算力大单，而后续交付情况成为市场新的关注点，算力大单从“签单”走向“交作业”。多位受访专家提到，甄别算力订单成色要分清两类合同：一类是采购量、金额尚未落地的框架协议；…",
+        "en": ""
+      },
+      "body": {
+        "zh": "12月6日，行云科技对外公告，今年公司累计公告披露的算力相关订单规模已超过200亿元。此前，迈信林与行云科技同步公告，解除今年6月签署的总额约8.9亿元算力服务器采购合同，要求行云科技于12月11日前一次性返还订金2.6688亿元并支付违约金。今年以来，多家上市公司对外披露算力大单，而后续交付情况成为市场新的关注点，算力大单从“签单”走向“交作业”。多位受访专家提到，甄别算力订单成色要分清两类合同：一类是采购量、金额尚未落地的框架协议；…",
+        "en": ""
+      },
+      "category": {
+        "zh": "落地案例",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-08",
+      "link": "https://36kr.com/newsflashes/4102771858212360?f=rss",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261208-04ba3758",
+      "lang": "zh",
+      "title": {
+        "zh": "“点数成金”提速，超130家A股公司参与数据资产入表",
+        "en": ""
+      },
+      "summary": {
+        "zh": "从“能不能入”到“合不合规”，A股数据资产入表正在进入新阶段。入表企业数量与规模稳步扩大，与此同时，交易所问询更细、审计把关更严。专家表示，数据资产入表已从“试水尝鲜”转向精耕细作，实务层面不少细节或仍有待在运行过程中进一步明确。Wind数据显示，今年前三季度，超130家A股上市公司参与数据资产入表工作，入表规模合计34.65亿元，参与企业数量及规模同比显著增长。（中证报）",
+        "en": ""
+      },
+      "body": {
+        "zh": "从“能不能入”到“合不合规”，A股数据资产入表正在进入新阶段。入表企业数量与规模稳步扩大，与此同时，交易所问询更细、审计把关更严。专家表示，数据资产入表已从“试水尝鲜”转向精耕细作，实务层面不少细节或仍有待在运行过程中进一步明确。Wind数据显示，今年前三季度，超130家A股上市公司参与数据资产入表工作，入表规模合计34.65亿元，参与企业数量及规模同比显著增长。（中证报）",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-08",
+      "link": "https://36kr.com/newsflashes/4102768295773952?f=rss",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261207-ad80ae5c",
+      "lang": "zh",
+      "title": {
+        "zh": "从M3到M4，MiniMax如何重构自身",
+        "en": ""
+      },
+      "summary": {
+        "zh": "作者 赵芮 编辑 张雨忻 12月6日，在上海西岸举行的MiniMax开放日上，MiniMax创始人主盐谈起了过去一年的研发失利。 从年初推出智能体模型，到 M3 研发遭遇重重挑战，再到几天前发布M4，闫俊杰这段经历形容为一部跌宕起伏的短剧。 为什么M3没有做好？为什么M4又能重新回到国内模型竞争的前沿？ 闫俊杰给出的答案，并不局限于技术层面。过去五个月，MiniMax 重新审视了公司的组织方式、技术路线和基础设施。在高端算力资源有限的条…",
+        "en": ""
+      },
+      "body": {
+        "zh": "作者 赵芮 编辑 张雨忻 12月6日，在上海西岸举行的MiniMax开放日上，MiniMax创始人主盐谈起了过去一年的研发失利。 从年初推出智能体模型，到 M3 研发遭遇重重挑战，再到几天前发布M4，闫俊杰这段经历形容为一部跌宕起伏的短剧。 为什么M3没有做好？为什么M4又能重新回到国内模型竞争的前沿？ 闫俊杰给出的答案，并不局限于技术层面。过去五个月，MiniMax 重新审视了公司的组织方式、技术路线和基础设施。在高端算力资源有限的条…",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-07",
+      "link": "https://36kr.com/p/4100965048698121?f=rss",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261207-ae80eefd",
+      "lang": "zh",
+      "title": {
+        "zh": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+        "en": ""
+      },
+      "summary": {
+        "zh": "模型、数据、训练框架都开源了",
+        "en": ""
+      },
+      "body": {
+        "zh": "模型、数据、训练框架都开源了",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-12-07",
+      "link": "https://www.qbitai.com/2026/12/515669.html",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261207-d940307f",
+      "lang": "zh",
+      "title": {
+        "zh": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+        "en": ""
+      },
+      "summary": {
+        "zh": "还有福利可以领取",
+        "en": ""
+      },
+      "body": {
+        "zh": "还有福利可以领取",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-12-07",
+      "link": "https://www.qbitai.com/2026/12/515753.html",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261207-799b2cae",
+      "lang": "zh",
+      "title": {
+        "zh": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+        "en": ""
+      },
+      "summary": {
+        "zh": "奥特曼：我根本没派活",
+        "en": ""
+      },
+      "body": {
+        "zh": "奥特曼：我根本没派活",
+        "en": ""
+      },
+      "category": {
+        "zh": "行业趋势",
+        "en": ""
+      },
+      "source": {
+        "zh": "qbitai.com",
+        "en": ""
+      },
+      "date": "2026-12-07",
+      "link": "https://www.qbitai.com/2026/12/515687.html",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261207-47842d7a",
+      "lang": "zh",
+      "title": {
+        "zh": "AI接住大众服务：深夜的猫、晚高峰的充电桩和换不掉的私教",
+        "en": ""
+      },
+      "summary": {
+        "zh": "作者｜王晗玉 编辑｜张帆 凌晨一点，家里的猫突然呕吐，你翻遍搜索引擎越查越慌，但附近的诊所早已下班；晚上八点，你在小区车棚扫码充电，插座没有反应，客服电话占线，而明天一早还要骑车上班；花几千块买了六十节私教课，半年里换了四位教练，连一个深蹲都被纠正了四套说法。 相似的矛盾也体现在产业供给端。在一些新经济领域，专业人才供给跟不上需求增长，服务高峰靠加人算不过账，老师傅的经验随人员流动而流失。 这些慌乱的、郁闷的、尴尬的瞬间，正被智能体接住…",
+        "en": ""
+      },
+      "body": {
+        "zh": "作者｜王晗玉 编辑｜张帆 凌晨一点，家里的猫突然呕吐，你翻遍搜索引擎越查越慌，但附近的诊所早已下班；晚上八点，你在小区车棚扫码充电，插座没有反应，客服电话占线，而明天一早还要骑车上班；花几千块买了六十节私教课，半年里换了四位教练，连一个深蹲都被纠正了四套说法。 相似的矛盾也体现在产业供给端。在一些新经济领域，专业人才供给跟不上需求增长，服务高峰靠加人算不过账，老师傅的经验随人员流动而流失。 这些慌乱的、郁闷的、尴尬的瞬间，正被智能体接住…",
+        "en": ""
+      },
+      "category": {
+        "zh": "人才市场",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-07",
+      "link": "https://36kr.com/p/4101869747831810?f=rss",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261207-5ba4d959",
+      "lang": "zh",
+      "title": {
+        "zh": "深圳头部机器人关节公司完成数亿元融资，三年营收复合增长率超100%｜硬氪首发",
+        "en": ""
+      },
+      "summary": {
+        "zh": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，机器人关节公司「零差云控」近日完成数亿元C++++轮融资，投资方包括鲁信创投、海汇投资、国元创新、唐兴资本。资金将重点投向核心技术研发，产能扩建及自动化升级，同时推进全球市场渠道搭建与海外业务布局。一苇资本和源式资本等共同担任融资财务顾问。 零差云控成立于2016年，公司长期聚焦高精度、高可靠性一体化谐波关节模组、磁性编码器的研发与规模化制造，面向工业自动化、医疗手术设备、电力作业、人形与具身智能机器…",
+        "en": ""
+      },
+      "body": {
+        "zh": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，机器人关节公司「零差云控」近日完成数亿元C++++轮融资，投资方包括鲁信创投、海汇投资、国元创新、唐兴资本。资金将重点投向核心技术研发，产能扩建及自动化升级，同时推进全球市场渠道搭建与海外业务布局。一苇资本和源式资本等共同担任融资财务顾问。 零差云控成立于2016年，公司长期聚焦高精度、高可靠性一体化谐波关节模组、磁性编码器的研发与规模化制造，面向工业自动化、医疗手术设备、电力作业、人形与具身智能机器…",
+        "en": ""
+      },
+      "category": {
+        "zh": "资本动向",
+        "en": ""
+      },
+      "source": {
+        "zh": "36kr.com",
+        "en": ""
+      },
+      "date": "2026-12-07",
+      "link": "https://36kr.com/p/4085007142038147?f=rss",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261207-9a976317",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations"
+      },
+      "summary": {
+        "zh": "",
+        "en": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+      },
+      "body": {
+        "zh": "",
+        "en": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+      },
+      "category": {
+        "zh": "",
+        "en": "Regulation"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-07",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261207-0e991413",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Nvidia, Microsoft, and OpenAI team up to connect AI agents"
+      },
+      "summary": {
+        "zh": "",
+        "en": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and…"
+      },
+      "body": {
+        "zh": "",
+        "en": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and…"
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "theverge.com"
+      },
+      "date": "2026-12-07",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261207-3f42bd9b",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
+      },
+      "summary": {
+        "zh": "",
+        "en": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+      },
+      "body": {
+        "zh": "",
+        "en": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+      },
+      "category": {
+        "zh": "",
+        "en": "Industry Trend"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-07",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261207-2876eb57",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Tesla, SpaceX call off merger over disagreements on valuation"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+      },
+      "body": {
+        "zh": "",
+        "en": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-07",
+      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261207-cf65a970",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "AI just got way better at remote work – but don’t freak out yet, CAIS researcher says"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Models can handle more jobs well, but a CAIS researcher thinks humans still have a few things going for them."
+      },
+      "body": {
+        "zh": "",
+        "en": "Models can handle more jobs well, but a CAIS researcher thinks humans still have a few things going for them."
+      },
+      "category": {
+        "zh": "",
+        "en": "Talent Market"
+      },
+      "source": {
+        "zh": "",
+        "en": "zdnet.com"
+      },
+      "date": "2026-12-07",
+      "link": "https://www.zdnet.com/innovation/ai-remote-work-improvements-cais/",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261207-d70b8922",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "Join Google and Kaggle’s new AI Evaluation Intensive"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Abstract intersecting boxes"
+      },
+      "body": {
+        "zh": "",
+        "en": "Abstract intersecting boxes"
+      },
+      "category": {
+        "zh": "",
+        "en": "Capital & M&A"
+      },
+      "source": {
+        "zh": "",
+        "en": "blog.google"
+      },
+      "date": "2026-12-07",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "archivedAt": "2026-12-08"
+    },
+    {
+      "slug": "fde-20261207-49eb03dc",
+      "lang": "en",
+      "title": {
+        "zh": "",
+        "en": "DoorDash data breach leaks over 273M users’ addresses"
+      },
+      "summary": {
+        "zh": "",
+        "en": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers."
+      },
+      "body": {
+        "zh": "",
+        "en": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers."
+      },
+      "category": {
+        "zh": "",
+        "en": "AI Security"
+      },
+      "source": {
+        "zh": "",
+        "en": "techcrunch.com"
+      },
+      "date": "2026-12-07",
+      "link": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "archivedAt": "2026-12-08"
+    },
     {
       "slug": "fde-20261207-5460628b",
       "lang": "zh",
